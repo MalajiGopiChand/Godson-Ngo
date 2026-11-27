@@ -39,7 +39,7 @@ The default build uses Vinext and produces a Cloudflare Workers server in `dist/
 
 ## Deploy to Vercel
 
-Import this repository with the project root set to `.`. The committed `vercel.json` selects Next.js, runs `npm run next:build`, and uses `.next` as the output directory. The default `npm run build` produces a Cloudflare Workers build and must not be used as Vercel's Next.js build command.
+Import this repository with the project root set to `.`. The committed `vercel.json` selects Next.js, runs `npm run next:build`, and uses `.next` as the output directory. The default `npm run build` also selects Next.js when Vercel sets `VERCEL=1`; elsewhere it produces the Cloudflare Workers build. Node.js is restricted to the tested 22.x release line.
 
 Add `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, and `NEXT_PUBLIC_SITE_URL` in Vercel's environment settings before deploying. Set the site URL to your deployment's public origin. The Supabase secret key is only needed by local provisioning/import scripts; the website does not need it in Vercel. Keep all `.env.local` files out of Git.
 
