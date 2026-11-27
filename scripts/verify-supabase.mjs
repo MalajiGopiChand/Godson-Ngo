@@ -7,7 +7,7 @@ const url=process.env.NEXT_PUBLIC_SUPABASE_URL,key=process.env.NEXT_PUBLIC_SUPAB
 const anon=createClient(url,key,{auth:{persistSession:false}});
 const jar=new Map();
 const admin=createServerClient(url,key,{cookies:{getAll:()=>[...jar].map(([name,value])=>({name,value})),setAll:items=>items.forEach(c=>jar.set(c.name,c.value))}});
-const{data:login,error:loginError}=await admin.auth.signInWithPassword({email:'godsonapngo@gmail.com',password});assert.ifError(loginError);
+const{data:login,error:loginError}=await admin.auth.signInWithPassword({email:'godsonministriesap@gmail.com',password});assert.ifError(loginError);
 const{data:allowed,error:roleError}=await admin.rpc('is_admin');assert.ifError(roleError);assert.equal(allowed,true);
 console.log('PASS: administrator sign-in and membership');
 const{data:publicItems,error:readError}=await anon.from('published_content').select('id,module,slug');assert.ifError(readError);assert.ok(publicItems.length>0);

@@ -1,24 +1,1097 @@
 [
-  {"module":"settings","slug":"website","position":0,"data":{"title":"Godson Social Service Society","tagline":"A little care. A brighter tomorrow.","description":"A social, cultural, health and education development organisation in Andhra Pradesh.","phone":"+91 94400 95578","whatsapp":"919440095578","email":"godsonapngo@gmail.com","address":"D. No. 16A, Pothavarappadu, Agiripalli Mandal, Eluru District, Andhra Pradesh – 521212, India.","logo":"/media/godson-logo.jpeg","footer":"Together, we can make care a part of every life.","maps_embed":"","maps_directions":"https://www.google.com/maps/search/?api=1&query=Pothavarappadu+Agiripalli+Andhra+Pradesh","visiting_hours":"Please call to arrange a visit.","facebook":"","instagram":"","youtube":"","seo_title":"Godson Social Service Society | Care, Education & Community","seo_description":"Together for children, elders and our community. Discover Godson Social Service Society in Andhra Pradesh and find a meaningful way to help.","autoplay":6500}},
-  {"module":"pages","slug":"home","position":0,"data":{"title":"Every act of care starts a brighter tomorrow.","subtitle":"ROOTED IN COMPASSION. UNITED IN SERVICE.","description":"A safe place to grow. A hand to hold. A community that cares. Together, we bring hope to children, elders and families in Andhra Pradesh.","body":"At Godson Social Service Society, care means showing up. Through education, elder support and community service, we work towards a future where every person feels valued.","image":"/media/education.png"}},
-  {"module":"pages","slug":"about","position":0,"data":{"title":"A shared belief. A more caring world.","subtitle":"THE HEART BEHIND GODSON","description":"We bring people together around a simple idea: everyone deserves care, dignity and the opportunity to thrive.","body":"Godson Social Service Society is a social, cultural, health and education development organisation based in Pothavarappadu, Andhra Pradesh. Our work brings together care for children, support for elders and service to the wider community.","mission":"To stand beside children, elders and families through compassionate care, education and community service.","vision":"A community where every generation can live with dignity, belonging and opportunity.","values":"Compassion, dignity, inclusion, responsibility and service.","history":"Our story is rooted in service to the local community. Each act of kindness helps us build a more supportive future, together.","image":"/media/community-visit.png"}},
-  {"module":"pages","slug":"donate","position":0,"data":{"title":"Your kindness can become someone's turning point.","description":"There is more than one way to make a difference. Share learning materials, daily essentials, your time or a little encouragement.","body":"Tell us how you would like to help. Our team will discuss current needs with you directly on WhatsApp.","categories":["Learning materials","Food and daily essentials","Elder care support","Celebrate a special day","Other support"],"whatsapp_template":"Hello Godson team, I would like to support your work.","image":"/media/learning-together.png"}},
-  {"module":"pages","slug":"volunteer","position":0,"data":{"title":"Bring your time. Leave a little hope.","description":"Your skills and presence can brighten someone's day. Join us in learning, caring and serving together.","body":"Whether you enjoy teaching, organising activities or simply listening, there is a meaningful conversation to start. Contact us about volunteering or internships.","categories":["Teaching and mentoring","Community activities","Elder companionship","Events and outreach","Internship enquiry"],"availability":["Weekdays","Weekends","Occasional visits","Internship"],"whatsapp_template":"Hello Godson team, I would like to volunteer.","image":"/media/community-outreach.png"}},
-  {"module":"pages","slug":"contact","position":0,"data":{"title":"Good things begin with a conversation.","description":"Ask a question, plan a visit or find your way to help. We would love to hear from you.","body":"Please contact our team before visiting so we can help you plan your time with us."}},
-  {"module":"sliders","slug":"care-and-learning","position":0,"data":{"title":"Every act of care starts a brighter tomorrow.","subtitle":"ROOTED IN COMPASSION. UNITED IN SERVICE.","description":"A safe place to grow. A hand to hold. A community that cares. Together, we bring hope to children, elders and families in Andhra Pradesh.","image":"/media/education.png","mobile_image":"/media/education.png","button_label":"Be part of the change","button_url":"/donate","enabled":true}},
-  {"module":"sliders","slug":"a-place-to-belong","position":1,"data":{"title":"A place to belong. A chance to flourish.","subtitle":"CARE THAT CONNECTS GENERATIONS","description":"From learning together to sharing everyday moments, kindness makes our community stronger.","image":"/media/learning-together.png","button_label":"Discover our work","button_url":"/services","enabled":true}},
-  {"module":"services","slug":"childrens-home","position":0,"data":{"title":"Children's Home","category":"CHILD CARE & EDUCATION","description":"A caring environment where children can learn, feel supported and look towards a brighter future.","body":"Every child deserves care, encouragement and opportunities to learn. Our Children's Home brings a sense of belonging into everyday life, with space for study, shared activities and community connection.","image":"/media/education.png","facilities":["Learning and study support","Daily care and companionship","Recreation and shared activities"],"gallery":["/media/celebration.png","/media/learning-together.png"],"whatsapp_message":"Hello, I would like to know more about the Children's Home."}},
-  {"module":"services","slug":"adarana-old-age-home","position":1,"data":{"title":"Adarana Old Age Home","category":"DIGNITY & ELDER CARE","description":"Companionship, respect and a sense of belonging for the elders in our community.","body":"Our elders deserve to feel valued and connected. Adarana Old Age Home is part of our commitment to thoughtful care, companionship and dignity across generations. Contact our team to learn about the home and current support needs.","image":"/media/godson-logo.jpeg","facilities":["Companionship and community","A caring environment","Support enquiries and planned visits"],"whatsapp_message":"Hello, I would like to know more about Adarana Old Age Home."}},
-  {"module":"services","slug":"community-outreach","position":2,"data":{"title":"Community & Education","category":"STRONGER TOGETHER","description":"Learning materials, shared experiences and local action that help our community move forward.","body":"When a community comes together, small acts add up. Our outreach connects people through educational support, cultural activities and service. Speak to our team about upcoming opportunities to take part.","image":"/media/community-outreach.png","facilities":["Education support","Community activities","Volunteer involvement"],"gallery":["/media/day-out.png","/media/community-visit.png"]}},
-  {"module":"leadership","slug":"co-founder","position":0,"data":{"title":"Our co-founder","role":"Co-founder","description":"A commitment to people. A life of service.","body":"The spirit of Godson is carried by people who believe in showing up for others. Our co-founder helps guide that commitment to care, education and community service.","image":"/media/co-founder.png"}},
-  {"module":"statistics","slug":"people-reached","position":0,"data":{"title":"People reached","number":900,"suffix":"+","description":"Through care and community service"}},
-  {"module":"statistics","slug":"care-areas","position":1,"data":{"title":"Areas of care","number":3,"suffix":"","description":"Children, elders and community"}},
-  {"module":"statistics","slug":"purpose","position":2,"data":{"title":"Shared purpose","number":1,"suffix":"","description":"A brighter tomorrow, together"}},
-  {"module":"albums","slug":"everyday-kindness","position":0,"data":{"title":"Everyday kindness","description":"Moments from our community","image":"/media/learning-together.png"}},
-  {"module":"gallery","slug":"learning-together","position":0,"data":{"title":"Little learners, big possibilities","alt":"Children together with learning materials at Godson","image":"/media/learning-together.png","category":"Education","album":"everyday-kindness","featured":true}},
-  {"module":"gallery","slug":"education","position":1,"data":{"title":"Making room for a brighter future","alt":"Children studying together at a long table","image":"/media/education.png","category":"Education","album":"everyday-kindness","featured":true}},
-  {"module":"gallery","slug":"outreach","position":2,"data":{"title":"Care is a community effort","alt":"Community gathering with children and volunteers","image":"/media/community-outreach.png","category":"Community","album":"everyday-kindness","featured":true}},
-  {"module":"gallery","slug":"a-day-out","position":3,"data":{"title":"Memories made together","alt":"Godson children and adults together in a garden","image":"/media/day-out.png","category":"Community","album":"everyday-kindness","featured":true}},
-  {"module":"gallery","slug":"visiting-together","position":4,"data":{"title":"Exploring the world together","alt":"Children and adults during a group visit","image":"/media/community-visit.png","category":"Community","album":"everyday-kindness"}},
-  {"module":"gallery","slug":"celebration","position":5,"data":{"title":"A little celebration, a lot of joy","alt":"Children sharing a celebration at their home","image":"/media/celebration.png","category":"Celebrations","album":"everyday-kindness"}}
+  {
+    "module": "settings",
+    "slug": "website",
+    "position": 0,
+    "data": {
+      "title": "Godson Social Service Society",
+      "tagline": "A little care. A brighter tomorrow.",
+      "description": "A social, cultural, health and education development organisation in Andhra Pradesh.",
+      "phone": "+91 94400 95578",
+      "whatsapp": "919440095578",
+      "email": "godsonapngo@gmail.com",
+      "address": "D. No. 16A, Pothavarappadu, Agiripalli Mandal, Eluru District, Andhra Pradesh – 521212, India.",
+      "logo": "/media/godson-logo.jpeg",
+      "footer": "Together, we can make care a part of every life.",
+      "maps_embed": "",
+      "maps_directions": "https://www.google.com/maps/search/?api=1&query=Pothavarappadu+Agiripalli+Andhra+Pradesh",
+      "visiting_hours": "Please call to arrange a visit.",
+      "facebook": "https://www.facebook.com/profile.php?id=61596722472543",
+      "instagram": "https://www.instagram.com/godsonsocialservicesociety/",
+      "youtube": "",
+      "seo_title": "Godson Social Service Society | Care, Education & Community",
+      "seo_description": "Together for children, elders and our community. Discover Godson Social Service Society in Andhra Pradesh and find a meaningful way to help.",
+      "autoplay": 6500,
+      "linkedin": "https://www.linkedin.com/in/godsonsocialservicesociety/"
+    }
+  },
+  {
+    "module": "pages",
+    "slug": "home",
+    "position": 0,
+    "data": {
+      "title": "Every act of care starts a brighter tomorrow.",
+      "subtitle": "ROOTED IN COMPASSION. UNITED IN SERVICE.",
+      "description": "A safe place to grow. A hand to hold. A community that cares. Together, we bring hope to children, elders and families in Andhra Pradesh.",
+      "body": "At Godson Social Service Society, care means showing up. Through education, elder support and community service, we work towards a future where every person feels valued.",
+      "image": "/media/education.png"
+    }
+  },
+  {
+    "module": "pages",
+    "slug": "about",
+    "position": 0,
+    "data": {
+      "title": "A shared belief. A more caring world.",
+      "subtitle": "THE HEART BEHIND GODSON",
+      "description": "We bring people together around a simple idea: everyone deserves care, dignity and the opportunity to thrive.",
+      "body": "Godson Social Service Society is a social, cultural, health and education development organisation based in Pothavarappadu, Andhra Pradesh. Our work brings together care for children, support for elders and service to the wider community.",
+      "mission": "To stand beside children, elders and families through compassionate care, education and community service.",
+      "vision": "A community where every generation can live with dignity, belonging and opportunity.",
+      "values": "Compassion, dignity, inclusion, responsibility and service.",
+      "history": "Our story is rooted in service to the local community. Each act of kindness helps us build a more supportive future, together.",
+      "image": "/media/community-visit.png"
+    }
+  },
+  {
+    "module": "pages",
+    "slug": "donate",
+    "position": 0,
+    "data": {
+      "title": "Your kindness can become someone's turning point.",
+      "description": "There is more than one way to make a difference. Share learning materials, daily essentials, your time or a little encouragement.",
+      "body": "Tell us how you would like to help. Our team will discuss current needs with you directly on WhatsApp.",
+      "categories": [
+        "Learning materials",
+        "Food and daily essentials",
+        "Elder care support",
+        "Celebrate a special day",
+        "Other support"
+      ],
+      "whatsapp_template": "Hello Godson team, I would like to support your work.",
+      "image": "/media/learning-together.png"
+    }
+  },
+  {
+    "module": "pages",
+    "slug": "volunteer",
+    "position": 0,
+    "data": {
+      "title": "Bring your time. Leave a little hope.",
+      "description": "Your skills and presence can brighten someone's day. Join us in learning, caring and serving together.",
+      "body": "Whether you enjoy teaching, organising activities or simply listening, there is a meaningful conversation to start. Contact us about volunteering or internships.",
+      "categories": [
+        "Teaching and mentoring",
+        "Community activities",
+        "Elder companionship",
+        "Events and outreach",
+        "Internship enquiry"
+      ],
+      "availability": [
+        "Weekdays",
+        "Weekends",
+        "Occasional visits",
+        "Internship"
+      ],
+      "whatsapp_template": "Hello Godson team, I would like to volunteer.",
+      "image": "/media/community-outreach.png"
+    }
+  },
+  {
+    "module": "pages",
+    "slug": "contact",
+    "position": 0,
+    "data": {
+      "title": "Good things begin with a conversation.",
+      "description": "Ask a question, plan a visit or find your way to help. We would love to hear from you.",
+      "body": "Please contact our team before visiting so we can help you plan your time with us."
+    }
+  },
+  {
+    "module": "sliders",
+    "slug": "care-and-learning",
+    "position": 0,
+    "data": {
+      "title": "Every act of care starts a brighter tomorrow.",
+      "subtitle": "ROOTED IN COMPASSION. UNITED IN SERVICE.",
+      "description": "A safe place to grow. A hand to hold. A community that cares. Together, we bring hope to children, elders and families in Andhra Pradesh.",
+      "image": "/media/education.png",
+      "mobile_image": "/media/education.png",
+      "button_label": "Be part of the change",
+      "button_url": "/donate",
+      "enabled": true
+    }
+  },
+  {
+    "module": "sliders",
+    "slug": "a-place-to-belong",
+    "position": 1,
+    "data": {
+      "title": "A place to belong. A chance to flourish.",
+      "subtitle": "CARE THAT CONNECTS GENERATIONS",
+      "description": "From learning together to sharing everyday moments, kindness makes our community stronger.",
+      "image": "/media/learning-together.png",
+      "button_label": "Discover our work",
+      "button_url": "/services",
+      "enabled": true
+    }
+  },
+  {
+    "module": "services",
+    "slug": "childrens-home",
+    "position": 0,
+    "data": {
+      "title": "Children's Home",
+      "category": "CHILD CARE & EDUCATION",
+      "description": "A caring environment where children can learn, feel supported and look towards a brighter future.",
+      "body": "Every child deserves care, encouragement and opportunities to learn. Our Children's Home brings a sense of belonging into everyday life, with space for study, shared activities and community connection.",
+      "image": "/media/education.png",
+      "facilities": [
+        "Learning and study support",
+        "Daily care and companionship",
+        "Recreation and shared activities"
+      ],
+      "gallery": [
+        "/media/celebration.png",
+        "/media/learning-together.png"
+      ],
+      "whatsapp_message": "Hello, I would like to know more about the Children's Home."
+    }
+  },
+  {
+    "module": "services",
+    "slug": "adarana-old-age-home",
+    "position": 1,
+    "data": {
+      "title": "Adarana Old Age Home",
+      "category": "DIGNITY & ELDER CARE",
+      "description": "Companionship, respect and a sense of belonging for the elders in our community.",
+      "body": "Our elders deserve to feel valued and connected. Adarana Old Age Home is part of our commitment to thoughtful care, companionship and dignity across generations. Contact our team to learn about the home and current support needs.",
+      "image": "/media/archive/adarana-shared-meal.jpg",
+      "facilities": [
+        "Companionship and community",
+        "A caring environment",
+        "Support enquiries and planned visits"
+      ],
+      "whatsapp_message": "Hello, I would like to know more about Adarana Old Age Home.",
+      "gallery": [
+        "/media/archive/community-health-registration.jpg",
+        "/media/archive/adarana-sub-collector-visit-prajabhoomi-2026.jpg"
+      ]
+    }
+  },
+  {
+    "module": "services",
+    "slug": "community-outreach",
+    "position": 2,
+    "data": {
+      "title": "Community & Education",
+      "category": "STRONGER TOGETHER",
+      "description": "Learning materials, shared experiences and local action that help our community move forward.",
+      "body": "When a community comes together, small acts add up. Our outreach connects people through educational support, cultural activities and service. Speak to our team about upcoming opportunities to take part.",
+      "image": "/media/community-outreach.png",
+      "facilities": [
+        "Education support",
+        "Community activities",
+        "Volunteer involvement"
+      ],
+      "gallery": [
+        "/media/day-out.png",
+        "/media/community-visit.png"
+      ]
+    }
+  },
+  {
+    "module": "leadership",
+    "slug": "co-founder",
+    "position": 0,
+    "data": {
+      "title": "Our co-founder",
+      "role": "Co-founder",
+      "description": "A commitment to people. A life of service.",
+      "body": "The spirit of Godson is carried by people who believe in showing up for others. Our co-founder helps guide that commitment to care, education and community service.",
+      "image": "/media/co-founder.png"
+    }
+  },
+  {
+    "module": "statistics",
+    "slug": "people-reached",
+    "position": 0,
+    "data": {
+      "title": "People reached",
+      "number": 900,
+      "suffix": "+",
+      "description": "Through care and community service"
+    }
+  },
+  {
+    "module": "statistics",
+    "slug": "care-areas",
+    "position": 1,
+    "data": {
+      "title": "Medical camp participants",
+      "number": 220,
+      "suffix": "",
+      "description": "Eedulagudem camp, August 2026"
+    }
+  },
+  {
+    "module": "statistics",
+    "slug": "purpose",
+    "position": 2,
+    "data": {
+      "title": "Press reports",
+      "number": 30,
+      "suffix": "",
+      "description": "Original clippings in our archive"
+    }
+  },
+  {
+    "module": "albums",
+    "slug": "everyday-kindness",
+    "position": 0,
+    "data": {
+      "title": "Everyday kindness",
+      "description": "Moments from our community",
+      "image": "/media/learning-together.png"
+    }
+  },
+  {
+    "module": "gallery",
+    "slug": "learning-together",
+    "position": 0,
+    "data": {
+      "title": "Little learners, big possibilities",
+      "alt": "Children together with learning materials at Godson",
+      "image": "/media/learning-together.png",
+      "category": "Education",
+      "album": "everyday-kindness",
+      "featured": true
+    }
+  },
+  {
+    "module": "gallery",
+    "slug": "education",
+    "position": 1,
+    "data": {
+      "title": "Making room for a brighter future",
+      "alt": "Children studying together at a long table",
+      "image": "/media/education.png",
+      "category": "Education",
+      "album": "everyday-kindness",
+      "featured": true
+    }
+  },
+  {
+    "module": "gallery",
+    "slug": "outreach",
+    "position": 2,
+    "data": {
+      "title": "Care is a community effort",
+      "alt": "Community gathering with children and volunteers",
+      "image": "/media/community-outreach.png",
+      "category": "Community",
+      "album": "everyday-kindness",
+      "featured": true
+    }
+  },
+  {
+    "module": "gallery",
+    "slug": "a-day-out",
+    "position": 3,
+    "data": {
+      "title": "Memories made together",
+      "alt": "Godson children and adults together in a garden",
+      "image": "/media/day-out.png",
+      "category": "Community",
+      "album": "everyday-kindness",
+      "featured": true
+    }
+  },
+  {
+    "module": "gallery",
+    "slug": "visiting-together",
+    "position": 4,
+    "data": {
+      "title": "Exploring the world together",
+      "alt": "Children and adults during a group visit",
+      "image": "/media/community-visit.png",
+      "category": "Community",
+      "album": "everyday-kindness"
+    }
+  },
+  {
+    "module": "gallery",
+    "slug": "celebration",
+    "position": 5,
+    "data": {
+      "title": "A little celebration, a lot of joy",
+      "alt": "Children sharing a celebration at their home",
+      "image": "/media/celebration.png",
+      "category": "Celebrations",
+      "album": "everyday-kindness"
+    }
+  },
+  {
+    "module": "news",
+    "slug": "free-medical-camp-andhra-prabha-2026",
+    "position": 0,
+    "data": {
+      "title": "Free mega medical camp reaches 220 people",
+      "original_title": "ఈదులగూడెంలో ఉచిత వైద్యశిబిరం : 220 మందికి చికిత్స",
+      "newspaper": "Andhra Prabha",
+      "date": "2026-08-22",
+      "page": "West Godavari · Page 9",
+      "category": "Health camps",
+      "description": "Andhra Prabha reports on Godson Social Service Society's free medical camp at Eedulagudem, where 220 people received consultations and support.",
+      "body": "The clipping covers the medical camp held on 21 August 2026 at Eedulagudem. It reports general and specialist consultations, health checks and medicines provided to approximately 220 people. Open the original Telugu clipping below for the complete report.",
+      "source_note": "Summary based on the newspaper clipping supplied by Godson Social Service Society.",
+      "url": "https://epaper.prabhanews.com/",
+      "image": "/media/archive/free-medical-camp-andhra-prabha-2026.jpg",
+      "clipping": "/media/archive/free-medical-camp-andhra-prabha-2026.jpg",
+      "featured": true
+    }
+  },
+  {
+    "module": "news",
+    "slug": "medicinal-plant-livelihoods-andhra-jyothy",
+    "position": 1,
+    "data": {
+      "title": "Medicinal-plant awareness and livelihood opportunities",
+      "original_title": "ఔషధ మొక్కలతో జీవనోపాధి",
+      "newspaper": "Andhra Jyothy",
+      "date": "2025-09-27",
+      "page": "Eluru · Page 11",
+      "category": "Environment",
+      "description": "A report on a Godson awareness programme exploring medicinal-plant cultivation and livelihood opportunities.",
+      "body": "The clipping reports an awareness and training programme at Pothavarappadu organised in the Godson community. It describes discussion of cultivation, community participation and livelihood opportunities. This is a report about the event; it is not medical advice.",
+      "source_note": "Summary based on the newspaper clipping supplied by Godson Social Service Society.",
+      "url": "https://epaper.andhrajyothy.com/",
+      "image": "/media/archive/medicinal-plant-livelihoods-andhra-jyothy.jpg",
+      "clipping": "/media/archive/medicinal-plant-livelihoods-andhra-jyothy.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "medicinal-plant-awareness-eenadu",
+    "position": 2,
+    "data": {
+      "title": "Community awareness on medicinal-plant cultivation",
+      "original_title": "ఔషధ మొక్కల పెంపకంతో సహజసిద్ధ ఆరోగ్యం",
+      "newspaper": "Eenadu",
+      "date": "2025-09-27",
+      "page": "Andhra Pradesh (Eluru) · Page 5",
+      "category": "Environment",
+      "description": "Eenadu covers a local awareness programme on medicinal plants, cultivation and community involvement.",
+      "body": "Eenadu covers a local awareness programme on medicinal plants, cultivation and community involvement.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "Summary based on the newspaper clipping supplied by Godson Social Service Society.",
+      "url": "https://epaper.eenadu.net/",
+      "image": "/media/archive/medicinal-plant-awareness-eenadu.jpg",
+      "clipping": "/media/archive/medicinal-plant-awareness-eenadu.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "plant-cultivation-training-prajakanti",
+    "position": 3,
+    "data": {
+      "title": "Training brings medicinal-plant awareness to the community",
+      "original_title": "ప్రాచీన భారతీయ వైద్య విధానమే ఔషధ మొక్కల పెంపకం",
+      "newspaper": "Prajakanti",
+      "date": "",
+      "page": "",
+      "category": "Environment",
+      "description": "A photo-rich report on Godson's plant-awareness training and community participation in Pothavarappadu.",
+      "body": "This clipping documents a training and awareness event featuring speakers, plant displays and local participants. The original report discusses cultivation and livelihoods. Statements about health benefits are the newspaper's reporting and should not replace professional medical advice.",
+      "source_note": "The supplied clipping does not show a publication date.",
+      "url": "",
+      "image": "/media/archive/plant-cultivation-training-prajakanti.jpg",
+      "clipping": "/media/archive/plant-cultivation-training-prajakanti.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "plant-awareness-mahanagar-2025",
+    "position": 4,
+    "data": {
+      "title": "Awareness programme connects cultivation and livelihoods",
+      "original_title": "ఔషధ మొక్కల పెంపకంతో ఆరోగ్యం, ఉపాధి",
+      "newspaper": "Mahanagar",
+      "date": "2025-09-27",
+      "page": "",
+      "category": "Environment",
+      "description": "Mahanagar reports on an awareness session and plant displays involving the Godson community.",
+      "body": "Mahanagar reports on an awareness session and plant displays involving the Godson community.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "Summary based on the newspaper clipping supplied by Godson Social Service Society.",
+      "url": "",
+      "image": "/media/archive/plant-awareness-mahanagar-2025.jpg",
+      "clipping": "/media/archive/plant-awareness-mahanagar-2025.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "plant-awareness-sakshi-2025",
+    "position": 5,
+    "data": {
+      "title": "Plant-cultivation programme featured in Sakshi",
+      "original_title": "ఔషధ మొక్కల పెంపకంతో ఆరోగ్యం, ఆదాయం",
+      "newspaper": "Sakshi",
+      "date": "2025-09-27",
+      "page": "Tiruvuru · Page 11",
+      "category": "Environment",
+      "description": "Sakshi's coverage of the Pothavarappadu awareness programme and its focus on community participation.",
+      "body": "Sakshi's coverage of the Pothavarappadu awareness programme and its focus on community participation.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "Summary based on the newspaper clipping supplied by Godson Social Service Society.",
+      "url": "https://epaper.sakshi.com/",
+      "image": "/media/archive/plant-awareness-sakshi-2025.jpg",
+      "clipping": "/media/archive/plant-awareness-sakshi-2025.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "plant-awareness-press-report",
+    "position": 6,
+    "data": {
+      "title": "Local press highlights Godson's plant-awareness work",
+      "original_title": "ఔషధ మొక్కల పెంపకంతో సహజసిద్ధ ఆరోగ్యం",
+      "newspaper": "Local press",
+      "date": "",
+      "page": "",
+      "category": "Environment",
+      "description": "A supplied Telugu report documents the plant-awareness session, speakers and participating community members.",
+      "body": "A supplied Telugu report documents the plant-awareness session, speakers and participating community members.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "The publisher and publication date are not visible in this supplied clipping.",
+      "url": "",
+      "image": "/media/archive/plant-awareness-press-report.jpg",
+      "clipping": "/media/archive/plant-awareness-press-report.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "plant-livelihoods-vaartha-2025",
+    "position": 7,
+    "data": {
+      "title": "Cultivation and livelihood programme covered by Vaartha",
+      "original_title": "ఔషధ మొక్కల పెంపకంతో జీవనోపాధి",
+      "newspaper": "Vaartha",
+      "date": "2025-09-27",
+      "page": "Page 7",
+      "category": "Environment",
+      "description": "Vaartha reports on the awareness programme held with Godson Social Service Society and medicinal-plant representatives.",
+      "body": "Vaartha reports on the awareness programme held with Godson Social Service Society and medicinal-plant representatives.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "Summary based on the newspaper clipping supplied by Godson Social Service Society.",
+      "url": "",
+      "image": "/media/archive/plant-livelihoods-vaartha-2025.jpg",
+      "clipping": "/media/archive/plant-livelihoods-vaartha-2025.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "medicinal-plants-public-offices",
+    "position": 8,
+    "data": {
+      "title": "Medicinal plants presented at local public offices",
+      "original_title": "ప్రభుత్వ కార్యాలయాలలో హెర్బల్ మొక్కలను నాటిన కోలేటి పాల్ రమేష్",
+      "newspaper": "Namaste Sri Teja News",
+      "date": "",
+      "page": "",
+      "category": "Environment",
+      "description": "A report records plant presentations and awareness activities at public offices in Agiripalli.",
+      "body": "The supplied report describes Godson representatives presenting medicinal plants and discussing cultivation at local offices, including the tahsildar office, police station and an Ayurveda facility. The clipping reports approximately 300 plants; this is an individual-event figure, not a verified cumulative planting total.",
+      "source_note": "The supplied clipping does not show a publication date.",
+      "url": "",
+      "image": "/media/archive/medicinal-plants-public-offices.jpg",
+      "clipping": "/media/archive/medicinal-plants-public-offices.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "exam-materials-students-170",
+    "position": 9,
+    "data": {
+      "title": "Exam materials distributed to 170 students",
+      "original_title": "విద్యార్థినీ విద్యార్థులు పట్టుదలతో ఉత్తమ ఫలితాలు సాధించవచ్చు",
+      "newspaper": "Prajakanti",
+      "date": "",
+      "page": "",
+      "category": "Education",
+      "description": "A school outreach report describes exam-material support for 170 students preparing for their examinations.",
+      "body": "A school outreach report describes exam-material support for 170 students preparing for their examinations.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "The supplied clipping does not show a publication year or complete date.",
+      "url": "",
+      "image": "/media/archive/exam-materials-students-170.jpg",
+      "clipping": "/media/archive/exam-materials-students-170.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "unity-in-diversity-andhra-prabha-2025",
+    "position": 10,
+    "data": {
+      "title": "Celebrating unity through culture and community",
+      "original_title": "భిన్నత్వంలో ఏకత్వమే మన దేశ ఔన్నత్యం",
+      "newspaper": "Andhra Prabha",
+      "date": "2025-02-18",
+      "page": "West Godavari · Page 9",
+      "category": "Culture & community",
+      "description": "A cultural-event report highlights unity in diversity and recognition of stage performers at a Godson-organised gathering.",
+      "body": "A cultural-event report highlights unity in diversity and recognition of stage performers at a Godson-organised gathering.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "Summary based on the newspaper clipping supplied by Godson Social Service Society.",
+      "url": "https://epaper.prabhanews.com/",
+      "image": "/media/archive/unity-in-diversity-andhra-prabha-2025.jpg",
+      "clipping": "/media/archive/unity-in-diversity-andhra-prabha-2025.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "plant-awareness-prajakanti-offices",
+    "position": 11,
+    "data": {
+      "title": "Plant-awareness outreach at public offices",
+      "original_title": "ఔషధ మొక్కల పెంపకం మరియు ప్రయోజనాలు",
+      "newspaper": "Prajakanti",
+      "date": "",
+      "page": "",
+      "category": "Environment",
+      "description": "Prajakanti documents local plant presentations, community discussions and awareness activities.",
+      "body": "Prajakanti documents local plant presentations, community discussions and awareness activities.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "The supplied clipping does not show a publication date.",
+      "url": "",
+      "image": "/media/archive/plant-awareness-prajakanti-offices.jpg",
+      "clipping": "/media/archive/plant-awareness-prajakanti-offices.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "ayurveda-awareness-andhra-jyothy-2025",
+    "position": 12,
+    "data": {
+      "title": "Godson marks an Ayurveda-awareness occasion",
+      "original_title": "ఆయుర్వేదం.. దివ్య ఔషధం",
+      "newspaper": "Andhra Jyothy",
+      "date": "2025-09-24",
+      "page": "Eluru · Page 9",
+      "category": "Environment",
+      "description": "A report on plant presentations and an Ayurveda-awareness activity involving Godson representatives.",
+      "body": "A report on plant presentations and an Ayurveda-awareness activity involving Godson representatives.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "Summary based on the newspaper clipping supplied by Godson Social Service Society.",
+      "url": "https://epaper.andhrajyothy.com/",
+      "image": "/media/archive/ayurveda-awareness-andhra-jyothy-2025.jpg",
+      "clipping": "/media/archive/ayurveda-awareness-andhra-jyothy-2025.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "unity-cultural-gathering-local-press",
+    "position": 13,
+    "data": {
+      "title": "Cultural gathering celebrates India's shared identity",
+      "original_title": "భిన్నత్వంలో ఏకత్వమే భారత దేశ ఔన్నత్యం",
+      "newspaper": "Mahanagar",
+      "date": "",
+      "page": "",
+      "category": "Culture & community",
+      "description": "Coverage of a cultural gathering bringing performers and community members together around unity in diversity.",
+      "body": "Coverage of a cultural gathering bringing performers and community members together around unity in diversity.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "The publication date is not visible in the supplied image.",
+      "url": "",
+      "image": "/media/archive/unity-cultural-gathering-local-press.jpg",
+      "clipping": "/media/archive/unity-cultural-gathering-local-press.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "unity-in-diversity-eenadu-2025",
+    "position": 14,
+    "data": {
+      "title": "Eenadu features Godson's cultural celebration",
+      "original_title": "భిన్నత్వంలో ఏకత్వమే దేశ ఔన్నత్యం",
+      "newspaper": "Eenadu",
+      "date": "2025-02-18",
+      "page": "Andhra Pradesh (Eluru) · Page 5",
+      "category": "Culture & community",
+      "description": "Eenadu reports on a cultural programme and recognition of performers organised with Godson Social Service Society.",
+      "body": "Eenadu reports on a cultural programme and recognition of performers organised with Godson Social Service Society.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "Summary based on the newspaper clipping supplied by Godson Social Service Society.",
+      "url": "https://epaper.eenadu.net/",
+      "image": "/media/archive/unity-in-diversity-eenadu-2025.jpg",
+      "clipping": "/media/archive/unity-in-diversity-eenadu-2025.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "heal-ai-cybersecurity-community-resource",
+    "position": 15,
+    "data": {
+      "title": "Community resource: AI and cybersecurity training",
+      "original_title": "తోటపల్లి హీల్ లో ఏఐ, సైబర్ సెక్యూరిటీ ఉచిత శిక్షణ",
+      "newspaper": "Telugu Tejam",
+      "date": "",
+      "page": "",
+      "category": "Community resources",
+      "description": "An archived third-party announcement about training at HEAL in Thotapalli, shared as a community information resource.",
+      "body": "This supplied clipping describes a HEAL training opportunity. It is included as third-party community information and does not establish that Godson runs the programme. Course terms and availability may have changed; contact the programme provider for current information.",
+      "source_note": "The supplied clipping has no visible publication date. This is an archived announcement, not a current admissions notice.",
+      "url": "",
+      "image": "/media/archive/heal-ai-cybersecurity-community-resource.jpg",
+      "clipping": "/media/archive/heal-ai-cybersecurity-community-resource.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "heal-technical-training-eenadu-2026",
+    "position": 16,
+    "data": {
+      "title": "Archived opportunity: technical training for students",
+      "original_title": "పేద విద్యార్థుల సాంకేతిక విద్యకు భరోసా!",
+      "newspaper": "Eenadu",
+      "date": "2026-08-23",
+      "page": "Telangana · Page 21",
+      "category": "Community resources",
+      "description": "Eenadu's archived announcement about third-party technical training at HEAL, including AI and cybersecurity.",
+      "body": "This is a third-party education announcement supplied for the community archive. Godson is not identified as the course operator. The dates, eligibility and application process in the original clipping should be checked with HEAL before use.",
+      "source_note": "Summary based on the newspaper clipping supplied by Godson Social Service Society.",
+      "url": "https://epaper.eenadu.net/",
+      "image": "/media/archive/heal-technical-training-eenadu-2026.jpg",
+      "clipping": "/media/archive/heal-technical-training-eenadu-2026.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "free-medical-camp-telugu-tejam",
+    "position": 17,
+    "data": {
+      "title": "Telugu Tejam covers the Eedulagudem medical camp",
+      "original_title": "ఈదులగూడెంలో ఉచిత వైద్య శిబిరం",
+      "newspaper": "Telugu Tejam",
+      "date": "",
+      "page": "",
+      "category": "Health camps",
+      "description": "The report describes consultations, health checks and medicine support for approximately 220 people at Godson's free camp.",
+      "body": "The report describes consultations, health checks and medicine support for approximately 220 people at Godson's free camp.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "The supplied clipping has no visible publication date; it describes the Eedulagudem camp.",
+      "url": "",
+      "image": "/media/archive/free-medical-camp-telugu-tejam.jpg",
+      "clipping": "/media/archive/free-medical-camp-telugu-tejam.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "adarana-sub-collector-visit-prajabhoomi-2026",
+    "position": 18,
+    "data": {
+      "title": "Sub-collector visits Adarana Old Age Home",
+      "original_title": "ఆదరణ వృద్ధాశ్రమాన్ని సందర్శించిన సబ్ కలెక్టర్",
+      "newspaper": "Prajabhoomi",
+      "date": "2026-02-04",
+      "page": "AP · Eluru · Page 13",
+      "category": "Elder care",
+      "description": "Prajabhoomi reports a sub-collector's visit to Adarana Old Age Home and a review of residents' care and facilities.",
+      "body": "The report documents an official visit to the Adarana home at Pothavarappadu. It describes conversations about residents' health, safety, food and facilities, with Godson representatives and local officials present.",
+      "source_note": "Summary based on the newspaper clipping supplied by Godson Social Service Society.",
+      "url": "https://epaper.prajabhoomi.com/clip/17472",
+      "image": "/media/archive/adarana-sub-collector-visit-prajabhoomi-2026.jpg",
+      "clipping": "/media/archive/adarana-sub-collector-visit-prajabhoomi-2026.jpg",
+      "featured": true
+    }
+  },
+  {
+    "module": "news",
+    "slug": "adarana-visit-andhra-jyothy-2026",
+    "position": 19,
+    "data": {
+      "title": "Adarana care and facilities featured in Andhra Jyothy",
+      "original_title": "వృద్ధాశ్రమాన్ని సందర్శించిన సబ్ కలెక్టర్",
+      "newspaper": "Andhra Jyothy",
+      "date": "2026-02-04",
+      "page": "Eluru · Page 9",
+      "category": "Elder care",
+      "description": "Andhra Jyothy covers an official visit and review of care at Godson's Adarana Old Age Home.",
+      "body": "Andhra Jyothy covers an official visit and review of care at Godson's Adarana Old Age Home.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "Summary based on the newspaper clipping supplied by Godson Social Service Society.",
+      "url": "https://epaper.andhrajyothy.com/",
+      "image": "/media/archive/adarana-visit-andhra-jyothy-2026.jpg",
+      "clipping": "/media/archive/adarana-visit-andhra-jyothy-2026.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "eye-care-camp-eenadu-2026",
+    "position": 20,
+    "data": {
+      "title": "Eye-care camp provides checks for 200 people",
+      "original_title": "నేత్ర సమస్యలను నిర్లక్ష్యం చేయొద్దు",
+      "newspaper": "Eenadu",
+      "date": "2026-04-22",
+      "page": "Andhra Pradesh (Eluru) · Page 5",
+      "category": "Health camps",
+      "description": "Eenadu reports an eye-care camp, describing examinations for 200 people and further referrals where needed.",
+      "body": "The supplied report documents the eye-care camp at Sundarayya Nagar in Agiripalli. It reports approximately 200 examinations and identifies 28 people for further cataract-related care. The original Telugu clipping is available below.",
+      "source_note": "Summary based on the newspaper clipping supplied by Godson Social Service Society.",
+      "url": "https://epaper.eenadu.net/",
+      "image": "/media/archive/eye-care-camp-eenadu-2026.jpg",
+      "clipping": "/media/archive/eye-care-camp-eenadu-2026.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "elders-day-metro-udayam",
+    "position": 21,
+    "data": {
+      "title": "Honouring elders and their contribution to community",
+      "original_title": "వృద్ధులు సమాజానికి మార్గదర్శకులు",
+      "newspaper": "Metro Udayam",
+      "date": "",
+      "page": "",
+      "category": "Elder care",
+      "description": "Coverage of an elders' celebration at Adarana, with recognition, shared activities and care for older community members.",
+      "body": "Coverage of an elders' celebration at Adarana, with recognition, shared activities and care for older community members.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "The report shows 1 October but no publication year is visible.",
+      "url": "",
+      "image": "/media/archive/elders-day-metro-udayam.jpg",
+      "clipping": "/media/archive/elders-day-metro-udayam.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "elders-day-sri-teja-news",
+    "position": 22,
+    "data": {
+      "title": "Elders' gathering brings recognition and care",
+      "original_title": "వైద్య నేత్ర ఉచిత శిబిరం.. జిల్లా ఉత్తమ సంఘ సేవా అవార్డు గ్రహీత కోలేటి పాల్",
+      "newspaper": "Namaste Sri Teja News",
+      "date": "",
+      "page": "",
+      "category": "Elder care",
+      "description": "The supplied report describes an elders' gathering, recognition of community service and health-care activities.",
+      "body": "The supplied report describes an elders' gathering, recognition of community service and health-care activities.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "The publication date is not visible in the supplied clipping.",
+      "url": "",
+      "image": "/media/archive/elders-day-sri-teja-news.jpg",
+      "clipping": "/media/archive/elders-day-sri-teja-news.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "elders-experience-prajakanti",
+    "position": 23,
+    "data": {
+      "title": "Sharing respect, companionship and care with elders",
+      "original_title": "వృద్ధుల అనుభవం సమాజానికి మార్గదర్శకం",
+      "newspaper": "Prajakanti",
+      "date": "",
+      "page": "",
+      "category": "Elder care",
+      "description": "A photo-rich report documents elders' recognition, a shared meal and community activities at Adarana.",
+      "body": "A photo-rich report documents elders' recognition, a shared meal and community activities at Adarana.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "The supplied clipping does not show a publication date.",
+      "url": "",
+      "image": "/media/archive/elders-experience-prajakanti.jpg",
+      "clipping": "/media/archive/elders-experience-prajakanti.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "service-award-medicinal-plants",
+    "position": 24,
+    "data": {
+      "title": "Godson recognised for community service",
+      "original_title": "గాడ్సన్ సోషల్ సర్వీస్ సొసైటీ కి ఉత్తమ సేవా అవార్డు",
+      "newspaper": "Local press",
+      "date": "",
+      "page": "",
+      "category": "Recognition",
+      "description": "A supplied report documents a service award connected with medicinal-plant cultivation, awareness and community work.",
+      "body": "A supplied report documents a service award connected with medicinal-plant cultivation, awareness and community work.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "The publisher masthead and publication date are not visible in the supplied clipping.",
+      "url": "",
+      "image": "/media/archive/service-award-medicinal-plants.jpg",
+      "clipping": "/media/archive/service-award-medicinal-plants.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "environment-day-planting-manjeera-galam",
+    "position": 25,
+    "data": {
+      "title": "Children join a community planting activity",
+      "original_title": "పర్యావరణ పరిరక్షణ భవిష్యత్ తరాలకు జీవనాధారం",
+      "newspaper": "Manjeera Galam",
+      "date": "",
+      "page": "",
+      "category": "Environment",
+      "description": "An Environment Day report shows children and Godson representatives planting a sapling and discussing care for nature.",
+      "body": "The report describes planting activities and environmental awareness involving the Godson community. It supports the organisation's involvement in planting, but does not provide a verified lifetime total of trees planted.",
+      "source_note": "The supplied clipping does not show a publication date.",
+      "url": "",
+      "image": "/media/archive/environment-day-planting-manjeera-galam.jpg",
+      "clipping": "/media/archive/environment-day-planting-manjeera-galam.jpg",
+      "featured": true
+    }
+  },
+  {
+    "module": "news",
+    "slug": "wildlife-awareness-eenadu-2026",
+    "position": 26,
+    "data": {
+      "title": "Students take part in wildlife-protection awareness",
+      "original_title": "వన్యప్రాణుల పరిరక్షణ అందరి బాధ్యత",
+      "newspaper": "Eenadu",
+      "date": "2026-03-04",
+      "page": "Andhra Pradesh (Eluru) · Page 5",
+      "category": "Environment",
+      "description": "Eenadu reports a wildlife-awareness activity involving Godson students and a shared commitment to protecting animals.",
+      "body": "Eenadu reports a wildlife-awareness activity involving Godson students and a shared commitment to protecting animals.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "Summary based on the newspaper clipping supplied by Godson Social Service Society.",
+      "url": "https://epaper.eenadu.net/",
+      "image": "/media/archive/wildlife-awareness-eenadu-2026.jpg",
+      "clipping": "/media/archive/wildlife-awareness-eenadu-2026.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "school-exam-support-prajakanti",
+    "position": 27,
+    "data": {
+      "title": "Encouraging students ahead of their examinations",
+      "original_title": "పదో తరగతి పరీక్షలు రాసే విద్యార్థులందరూ ఉత్తమ ఫలితాలు సాధించాలి",
+      "newspaper": "Prajakanti",
+      "date": "",
+      "page": "",
+      "category": "Education",
+      "description": "A report documents Godson's distribution of examination materials and encouragement to school students.",
+      "body": "A report documents Godson's distribution of examination materials and encouragement to school students.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "The supplied clipping does not show a publication date.",
+      "url": "",
+      "image": "/media/archive/school-exam-support-prajakanti.jpg",
+      "clipping": "/media/archive/school-exam-support-prajakanti.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "school-exam-support-local-report",
+    "position": 28,
+    "data": {
+      "title": "Local report highlights school-material support",
+      "original_title": "విద్యార్థులందరూ ఉత్తమ ఫలితాలు సాధించాలి",
+      "newspaper": "Local press",
+      "date": "",
+      "page": "",
+      "category": "Education",
+      "description": "A supplied newspaper clipping shows the presentation of learning and examination materials to students.",
+      "body": "A supplied newspaper clipping shows the presentation of learning and examination materials to students.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "The image is low resolution. Publisher and date are not visible; no precise participant count is inferred.",
+      "url": "",
+      "image": "/media/archive/school-exam-support-local-report.jpg",
+      "clipping": "/media/archive/school-exam-support-local-report.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "news",
+    "slug": "community-leadership-paul-ramesh",
+    "position": 29,
+    "data": {
+      "title": "Press profile recognises Paul Ramesh's community work",
+      "original_title": "మండల క్రిస్టియన్ మైనారిటీ సెల్ అధ్యక్షునిగా కోలేటి పాల్ రమేష్",
+      "newspaper": "Local press",
+      "date": "",
+      "page": "",
+      "category": "Recognition",
+      "description": "An archived profile records a community leadership appointment and describes Paul Ramesh's local service activities.",
+      "body": "An archived profile records a community leadership appointment and describes Paul Ramesh's local service activities.\n\nOpen the supplied original Telugu clipping below to read the full report.",
+      "source_note": "This is an archived newspaper report. The publication date is not shown, and the appointment is not presented as a verified current position.",
+      "url": "",
+      "image": "/media/archive/community-leadership-paul-ramesh.jpg",
+      "clipping": "/media/archive/community-leadership-paul-ramesh.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "gallery",
+    "slug": "community-awareness-gathering",
+    "position": 6,
+    "data": {
+      "title": "A community comes together",
+      "alt": "Participants seated at a community awareness gathering",
+      "category": "Community",
+      "album": "community-stories",
+      "image": "/media/archive/community-awareness-gathering.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "gallery",
+    "slug": "plant-awareness-session",
+    "position": 7,
+    "data": {
+      "title": "Sharing knowledge, growing together",
+      "alt": "A speaker addressing a medicinal-plant awareness programme",
+      "category": "Environment",
+      "album": "community-stories",
+      "image": "/media/archive/plant-awareness-session.jpg",
+      "featured": true
+    }
+  },
+  {
+    "module": "gallery",
+    "slug": "community-health-registration",
+    "position": 8,
+    "data": {
+      "title": "Care begins with a conversation",
+      "alt": "Community members registering during a health-care activity",
+      "category": "Health camps",
+      "album": "community-stories",
+      "image": "/media/archive/community-health-registration.jpg",
+      "featured": true
+    }
+  },
+  {
+    "module": "gallery",
+    "slug": "adarana-shared-meal",
+    "position": 9,
+    "data": {
+      "title": "Care, dignity and a shared meal",
+      "alt": "A shared meal with elders at Adarana Old Age Home",
+      "category": "Elder care",
+      "album": "community-stories",
+      "image": "/media/archive/adarana-shared-meal.jpg",
+      "featured": true
+    }
+  },
+  {
+    "module": "gallery",
+    "slug": "community-recognition",
+    "position": 10,
+    "data": {
+      "title": "Recognising a spirit of service",
+      "alt": "A community recognition and felicitation moment",
+      "category": "Recognition",
+      "album": "community-stories",
+      "image": "/media/archive/community-recognition.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "gallery",
+    "slug": "eye-camp-poster-april-2026",
+    "position": 11,
+    "data": {
+      "title": "Eye-care camp · 21 April 2026",
+      "alt": "Archived Godson eye-care camp poster dated 21 April 2026",
+      "category": "Archived events",
+      "album": "community-stories",
+      "image": "/media/archive/eye-camp-poster-april-2026.jpg",
+      "featured": false
+    }
+  },
+  {
+    "module": "albums",
+    "slug": "community-stories",
+    "position": 1,
+    "data": {
+      "title": "Care in our community",
+      "description": "Community care, awareness and moments of service",
+      "image": "/media/archive/adarana-shared-meal.jpg"
+    }
+  },
+  {
+    "module": "statistics",
+    "slug": "planting-target",
+    "position": 3,
+    "data": {
+      "title": "Planting target",
+      "number": 12000,
+      "suffix": "+",
+      "description": "A future goal for a greener community",
+      "is_target": true
+    }
+  },
+  {
+    "module": "services",
+    "slug": "community-health-camps",
+    "position": 3,
+    "data": {
+      "title": "Community Health Camps",
+      "category": "HEALTH & WELLBEING",
+      "description": "Connecting people with health checks, consultations and caring community support.",
+      "body": "Our supplied press archive documents free medical and eye-care camps in the local community. Reports include the August 2026 Eedulagudem camp, which reached approximately 220 people, and an April 2026 eye-care camp. Contact our team to discuss current activities or support needs.",
+      "image": "/media/archive/community-health-registration.jpg",
+      "facilities": [
+        "Community health awareness",
+        "Medical and eye-care camp coordination",
+        "Volunteer and local support"
+      ],
+      "gallery": [
+        "/media/archive/free-medical-camp-andhra-prabha-2026.jpg",
+        "/media/archive/eye-care-camp-eenadu-2026.jpg"
+      ]
+    }
+  },
+  {
+    "module": "services",
+    "slug": "a-greener-community",
+    "position": 4,
+    "data": {
+      "title": "A Greener Community",
+      "category": "ENVIRONMENT & AWARENESS",
+      "description": "Planting, environmental learning and community participation for future generations.",
+      "body": "From sapling planting with children to awareness sessions on cultivation, our environmental activities encourage people to care for the world around them. Our 12,000+ planting figure is a future target, rather than a verified total already planted.",
+      "image": "/media/archive/plant-awareness-session.jpg",
+      "facilities": [
+        "Planting and awareness activities",
+        "Learning together about the environment",
+        "Community participation"
+      ],
+      "gallery": [
+        "/media/archive/environment-day-planting-manjeera-galam.jpg",
+        "/media/archive/wildlife-awareness-eenadu-2026.jpg"
+      ]
+    }
+  },
+  {
+    "module": "services",
+    "slug": "culture-and-community",
+    "position": 5,
+    "data": {
+      "title": "Culture & Community",
+      "category": "BELONGING & SHARED EXPERIENCES",
+      "description": "Bringing people together through cultural gatherings, recognition and shared moments.",
+      "body": "Our community is strengthened by opportunities to come together. The supplied press reports document cultural programmes, recognition of performers and celebrations of unity in diversity. Discover the original reports in our press archive.",
+      "image": "/media/community-visit.png",
+      "facilities": [
+        "Cultural gatherings",
+        "Community recognition",
+        "Intergenerational connection"
+      ],
+      "gallery": [
+        "/media/archive/unity-in-diversity-eenadu-2025.jpg"
+      ]
+    }
+  }
 ]

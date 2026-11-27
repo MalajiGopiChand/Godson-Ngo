@@ -85,7 +85,7 @@ create policy "Administrator media update" on storage.objects for update to auth
 drop policy if exists "Administrator unused media deletion" on storage.objects;
 create policy "Administrator unused media deletion" on storage.objects for delete to authenticated using (bucket_id = 'godson-media' and public.is_admin() and not public.is_published_media(name));
 -- Claim only the explicitly provisioned account. Never authorize based on user-editable metadata.
-insert into public.admin_users(user_id,display_name) select id,'Godson Administrator' from auth.users where lower(email) = 'godsonapngo@gmail.com' on conflict(user_id) do nothing;
+insert into public.admin_users(user_id,display_name) select id,'Godson Administrator' from auth.users where lower(email) = 'godsonministriesap@gmail.com' on conflict(user_id) do nothing;
 create or replace function public.reorder_content(ids uuid[]) returns void language plpgsql security invoker set search_path = '' as $$
 begin
   if not public.is_admin() then raise exception 'Administrator access required'; end if;

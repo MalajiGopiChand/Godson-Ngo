@@ -18,7 +18,9 @@ export default function AuthForm({ recovery = false, accessError = false }: { re
       } else if (factor) {
         const { error } = await supabase.auth.mfa.challengeAndVerify({ factorId: factor, code: String(d.get('code')) }); if (error) throw error; location.assign('/admin/dashboard');
       } else {
-        const { error } = await supabase.auth.signInWithPassword({ email: String(d.get('email')), password: String(d.get('password')) }); if (error) throw new Error('Unable to sign in. Check your email and password.');
+        const email = String(d.get('email')).trim().toLowerCase();
+        const { error } = await supabase.auth.signInWithPassword({ email, password: String(d.get('password')) });
+        if (error) throw new Error(error.status === 429 ? 'Too many sign-in attempts. Please wait a moment and try again.' : 'Unable to sign in. Check your administrator email and password.');
         const { data: factors } = await supabase.auth.mfa.listFactors(); const totp = factors?.totp.find(f => f.status === 'verified');
         if (totp) setFactor(totp.id); else {
           const { data, error: membershipError } = await supabase.rpc('is_admin');

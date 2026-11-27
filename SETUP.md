@@ -8,7 +8,7 @@ Responsive NGO website and private Supabase CMS, using React, Next.js App Router
 - Admin login: `/admin/login`
 - Admin dashboard: `/admin/dashboard`
 - Supabase project: https://supabase.com/dashboard/project/feoemiyoydutfepkynbr
-- Administrator email: `godsonapngo@gmail.com`
+- Administrator email: `godsonministriesap@gmail.com`
 
 The initial password was provisioned privately from the supplied attachment. It is absent from application source. Change it in Account & Security after first login. The admin login is intentionally absent from public navigation. Knowing the URL does not grant access.
 
@@ -68,6 +68,17 @@ npm run build
 
 The link tests cover script URL rejection, WhatsApp encoding and YouTube validation. `scripts/verify-supabase.mjs` verifies administrator login, anonymous authorization, draft privacy, storage privacy and authenticated dashboard rendering. It creates a temporary private draft and media, then removes them. Supply the password through stdin, never command arguments.
 
-Build, type checks, route HTTP checks and Supabase integration checks were run. Visual browser QA was unavailable because the computer-use tool could not verify the Windows browser URL.
+Build, type checks, route HTTP checks and Supabase integration checks were run. Desktop and mobile browser checks verified the refreshed homepage, archive search, original clipping dialog, administrator login, CMS article editor and logout.
 
 Rotate the secret key shared in chat before wider production use. The website does not require it at runtime.
+
+
+## Press archive update
+
+The 38 supplied image attachments were reviewed. The two duplicate clipping copies are consolidated, with the original-file mapping in `lib/press-asset-manifest.json`. There are 30 press reports, five event photographs and one archived eye-camp poster. Article summaries distinguish undated reports, archived third-party training opportunities and documented event counts. Source clippings can be enlarged in the public archive.
+
+The 12K+ planting figure is explicitly a future planting target, not an achieved or independently verified total. Change it in Impact Statistics when verified figures are available.
+
+The administrator email is now godsonministriesap@gmail.com. It uses the privately supplied password and retains the existing administrator identity and membership.
+
+The Supabase MCP server is installed globally and authenticated through OAuth. `codex mcp list` verifies its enabled OAuth state. Supabase and Supabase Postgres Best Practices skills are installed for the next turn.
