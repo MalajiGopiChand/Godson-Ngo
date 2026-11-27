@@ -1,0 +1,1 @@
+export default function Loading() { return <div className="route-loading" role="status"><img src="/media/godson-logo.jpeg" alt="Godson" /><div className="loader-line" /><p>Bringing our community closer…</p></div>; }

@@ -1,0 +1,6 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {safeLink,whatsappLink,youtubeEmbed} from '../lib/links.mjs';
+test('content links reject script schemes, protocol-relative URLs and malformed URLs',()=>{for(const url of ['javascript:alert(1)','data:text/html,test','//evil.example','not a url'])assert.equal(safeLink(url),'#');assert.equal(safeLink('/services/childrens-home'),'/services/childrens-home');assert.equal(safeLink('https://example.org'),'https://example.org');});
+test('WhatsApp messages encode contact-form input without changing the destination',()=>{const link=new URL(whatsappLink('+91 94400 95578','Hello & name=Test\nSupport?'));assert.equal(link.hostname,'wa.me');assert.equal(link.pathname,'/919440095578');assert.equal(link.searchParams.get('text'),'Hello & name=Test\nSupport?');});
+test('video embeds accept only YouTube hosts and valid video IDs',()=>{assert.equal(youtubeEmbed('https://youtu.be/dQw4w9WgXcQ'),'https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ');assert.equal(youtubeEmbed('https://youtube.com/shorts/dQw4w9WgXcQ'),'https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ');assert.equal(youtubeEmbed('https://evil.example/watch?v=dQw4w9WgXcQ'),'');assert.equal(youtubeEmbed('javascript:alert(1)'),'');});
