@@ -37,6 +37,14 @@ npm run build
 
 The default build uses Vinext and produces a Cloudflare Workers server in `dist/server` and browser assets in `dist/client`. Standard Next.js development and build scripts are also available as `next:dev`, `next:build` and `next:start`.
 
+## Deploy to Vercel
+
+Import this repository with the project root set to `.`. The committed `vercel.json` selects Next.js, runs `npm run next:build`, and uses `.next` as the output directory. The default `npm run build` produces a Cloudflare Workers build and must not be used as Vercel's Next.js build command.
+
+Add `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, and `NEXT_PUBLIC_SITE_URL` in Vercel's environment settings before deploying. Set the site URL to your deployment's public origin. The Supabase secret key is only needed by local provisioning/import scripts; the website does not need it in Vercel. Keep all `.env.local` files out of Git.
+
+To verify the Vercel build locally, run `npm run next:build` and check that `.next/routes-manifest.json` exists. Pushing to `main` triggers a new deployment when this GitHub repository is connected to a Vercel project.
+
 ## Database and configuration
 
 See [SETUP.md](SETUP.md) for Supabase setup, content management, authentication settings and deployment notes. Database policies are in [the SQL migration](supabase/migrations/001_godson_cms.sql).
