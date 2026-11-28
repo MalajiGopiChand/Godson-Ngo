@@ -105,3 +105,18 @@ Set the Supabase public URL/key and `NEXT_PUBLIC_SITE_URL` in the Hostinger appl
 The official Hostinger CLI can deploy the pushed GitHub branch or a source archive. Local account links under `.hostinger/` and all `.env*` files are excluded from the source repository. Hostinger account sign-in and an available Node.js hosting slot are required. Prefer a temporary Hostinger subdomain for the initial verification before switching an existing live domain.
 
 Hostinger compatibility: `hostinger:build` uses `next build --webpack`, and the Next config is `next.config.mjs`. This avoids Next.js 16.3.3+ native Turbopack requirements on older Hostinger glibc build hosts. The Vercel build keeps its own existing command.
+
+## Search visibility
+
+The approved public-page titles and descriptions are in `lib/seo-defaults.json`.
+Published CMS search fields override these defaults for editable pages and services;
+the homepage uses Admin → SEO Settings. `scripts/update-seo.mjs` applies the approved
+titles to existing content while preserving unrelated drafts. Run it privately with
+`node --env-file=.env.local scripts/update-seo.mjs` when applying this update elsewhere.
+
+Public pages include canonical URLs, Open Graph and Twitter metadata. The root
+includes Organisation structured data and the supplied Google verification meta tag.
+The supplied verification TXT record is also present in Hostinger DNS. In Google
+Search Console, complete Verify and submit `https://godsonsocialservicesociety.org/sitemap.xml`.
+Publishing verification tokens does not itself confirm Google has accepted ownership
+or indexed the pages. Administrator and recovery pages remain excluded from indexing.

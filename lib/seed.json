@@ -19,8 +19,8 @@
       "facebook": "https://www.facebook.com/profile.php?id=61596722472543",
       "instagram": "https://www.instagram.com/godsonsocialservicesociety/",
       "youtube": "",
-      "seo_title": "Godson Social Service Society | Care, Education & Community",
-      "seo_description": "Together for children, elders and our community. Discover Godson Social Service Society in Andhra Pradesh and find a meaningful way to help.",
+      "seo_title": "Godson Social Service Society | NGO in Andhra Pradesh",
+      "seo_description": "Godson Social Service Society supports children, older people and communities in Andhra Pradesh through education, care, health camps and social welfare.",
       "autoplay": 6500,
       "linkedin": "https://www.linkedin.com/in/godsonsocialservicesociety/"
     }
@@ -34,7 +34,9 @@
       "subtitle": "ROOTED IN COMPASSION. UNITED IN SERVICE.",
       "description": "A safe place to grow. A hand to hold. A community that cares. Together, we bring hope to children, elders and families in Andhra Pradesh.",
       "body": "At Godson Social Service Society, care means showing up. Through education, elder support and community service, we work towards a future where every person feels valued.",
-      "image": "/media/education.png"
+      "image": "/media/education.png",
+      "seo_title": "Godson Social Service Society | NGO in Andhra Pradesh",
+      "seo_description": "Godson Social Service Society supports children, older people and communities in Andhra Pradesh through education, care, health camps and social welfare."
     }
   },
   {
@@ -50,7 +52,9 @@
       "vision": "A community where every generation can live with dignity, belonging and opportunity.",
       "values": "Compassion, dignity, inclusion, responsibility and service.",
       "history": "Our story is rooted in service to the local community. Each act of kindness helps us build a more supportive future, together.",
-      "image": "/media/community-visit.png"
+      "image": "/media/community-visit.png",
+      "seo_title": "About Godson Social Service Society | Eluru",
+      "seo_description": "Learn about Godson Social Service Society, our co-founder and our work supporting children, elders and communities in Eluru district, Andhra Pradesh."
     }
   },
   {
@@ -104,7 +108,9 @@
     "data": {
       "title": "Good things begin with a conversation.",
       "description": "Ask a question, plan a visit or find your way to help. We would love to hear from you.",
-      "body": "Please contact our team before visiting so we can help you plan your time with us."
+      "body": "Please contact our team before visiting so we can help you plan your time with us.",
+      "seo_title": "Contact Godson Social Service Society | Agiripalli",
+      "seo_description": "Contact Godson Social Service Society in the Agiripalli area of Eluru district to ask about our services, arrange a visit or explore ways to help."
     }
   },
   {
@@ -155,7 +161,9 @@
         "/media/celebration.png",
         "/media/learning-together.png"
       ],
-      "whatsapp_message": "Hello, I would like to know more about the Children's Home."
+      "whatsapp_message": "Hello, I would like to know more about the Children's Home.",
+      "seo_title": "Children's Home in Eluru | Godson",
+      "seo_description": "Discover how Godson's Children's Home supports children in Eluru district with a caring environment, education and opportunities to grow."
     }
   },
   {
@@ -177,7 +185,9 @@
       "gallery": [
         "/media/archive/community-health-registration.jpg",
         "/media/archive/adarana-sub-collector-visit-prajabhoomi-2026.jpg"
-      ]
+      ],
+      "seo_title": "Adarana Old Age Home | Eluru District",
+      "seo_description": "Learn about Adarana Old Age Home in Eluru district, where Godson Social Service Society supports older people with care, companionship and dignity."
     }
   },
   {
@@ -1050,7 +1060,9 @@
       "gallery": [
         "/media/archive/free-medical-camp-andhra-prabha-2026.jpg",
         "/media/archive/eye-care-camp-eenadu-2026.jpg"
-      ]
+      ],
+      "seo_title": "Free Medical Camps in Andhra Pradesh | Godson",
+      "seo_description": "Explore Godson's free medical and eye-care camps in Andhra Pradesh, bringing community members access to consultations, health checks and support."
     }
   },
   {
