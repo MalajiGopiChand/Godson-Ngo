@@ -98,7 +98,7 @@ Vercel’s project firewall is enabled. A custom deny rule blocks .env, .git, Wo
 
 ## Hostinger deployment
 
-Use a Hostinger Node.js Web App on a supported existing plan, with framework **Next.js**, Node.js **22**, repository root `.`, build script **hostinger:build**, and output directory **.next**. The runtime command is `npm run hostinger:start`; it binds to `0.0.0.0` and respects the host's PORT environment variable. If the host instead invokes the default build and start scripts, set `DEPLOY_TARGET=node`.
+Use a Hostinger Node.js Web App on a supported existing plan, with framework **Next.js**, Node.js **22**, repository root `.`, build script **build**, and output directory **.next**. The runtime command is `npm start`; it binds to `0.0.0.0` and respects the host's PORT environment variable. The default build and start commands use Next.js regardless of `DEPLOY_TARGET`. The `hostinger:build` and `hostinger:start` aliases remain valid. The previous Sites workflow is available as `sites:build` and `sites:start`.
 
 Set the Supabase public URL/key and `NEXT_PUBLIC_SITE_URL` in the Hostinger application environment before building. Use the Hostinger application's actual HTTPS origin for the site URL. The local secret key and admin password are not deployment environment variables. Google reviews have the separate optional configuration described above. A shared static/PHP `public_html` upload cannot run this site's private admin, session refresh, or API routes.
 

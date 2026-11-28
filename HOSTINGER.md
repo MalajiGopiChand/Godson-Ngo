@@ -12,19 +12,22 @@ Use these build settings:
 | Node.js | 22.x |
 | Package manager | npm |
 | Install command, if shown | `npm ci --include=optional` |
-| Build script | `hostinger:build` |
-| Build command, if shown | `npm run hostinger:build` |
+| Build script | `build` |
+| Build command, if shown | `npm run build` |
 | Output directory | `.next` |
-| Start command, if shown | `npm run hostinger:start` |
+| Start command, if shown | `npm start` |
 
 Keep these application environment variables in hPanel before rebuilding:
 
 ```text
-DEPLOY_TARGET=node
 NEXT_PUBLIC_SITE_URL=https://godsonsocialservicesociety.org
 NEXT_PUBLIC_SUPABASE_URL=https://feoemiyoydutfepkynbr.supabase.co
 NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_IaLEnwcx2cQkHKP20n1rYg_QhFY6OyE
 ```
+
+The default build always produces Next.js output in `.next`, even without a
+`DEPLOY_TARGET` variable. `hostinger:build` and `hostinger:start` also remain valid
+aliases. Keep the output directory set to `.next` with the Next.js framework.
 
 The application uses `next.config.mjs`, which loads directly in Node.js, and
 `next build --webpack`, as Hostinger recommends for Next.js 16 on its build image.
