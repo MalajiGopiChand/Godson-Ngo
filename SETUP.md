@@ -103,3 +103,5 @@ Use a Hostinger Node.js Web App on a supported existing plan, with framework **N
 Set the Supabase public URL/key and `NEXT_PUBLIC_SITE_URL` in the Hostinger application environment before building. Use the Hostinger application's actual HTTPS origin for the site URL. The local secret key and admin password are not deployment environment variables. Google reviews have the separate optional configuration described above. A shared static/PHP `public_html` upload cannot run this site's private admin, session refresh, or API routes.
 
 The official Hostinger CLI can deploy the pushed GitHub branch or a source archive. Local account links under `.hostinger/` and all `.env*` files are excluded from the source repository. Hostinger account sign-in and an available Node.js hosting slot are required. Prefer a temporary Hostinger subdomain for the initial verification before switching an existing live domain.
+
+Hostinger compatibility: `hostinger:build` uses `next build --webpack`, and the Next config is `next.config.mjs`. This avoids Next.js 16.3.3+ native Turbopack requirements on older Hostinger glibc build hosts. The Vercel build keeps its own existing command.

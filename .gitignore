@@ -16,6 +16,9 @@
 /out/
 next-env.d.ts
 *.tsbuildinfo
+# Next.js temporary config transpilation artifacts
+*.next.config.*
+next.config.compiled.*
 
 # Test output
 /coverage/

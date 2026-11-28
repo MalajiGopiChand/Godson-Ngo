@@ -1,0 +1,44 @@
+# Upload this project to Hostinger
+
+Download the latest main-branch ZIP from GitHub. In hPanel, replace the previous
+Node.js application source with this archive; do not merge it with the old upload.
+Select the extracted folder containing `package.json` as the project root.
+
+Use these build settings:
+
+| Setting | Value |
+| --- | --- |
+| Framework | Next.js |
+| Node.js | 22.x |
+| Package manager | npm |
+| Install command, if shown | `npm ci --include=optional` |
+| Build script | `hostinger:build` |
+| Build command, if shown | `npm run hostinger:build` |
+| Output directory | `.next` |
+| Start command, if shown | `npm run hostinger:start` |
+
+Keep these application environment variables in hPanel before rebuilding:
+
+```text
+DEPLOY_TARGET=node
+NEXT_PUBLIC_SITE_URL=https://godsonsociety.org
+NEXT_PUBLIC_SUPABASE_URL=https://feoemiyoydutfepkynbr.supabase.co
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_IaLEnwcx2cQkHKP20n1rYg_QhFY6OyE
+```
+
+The application uses `next.config.mjs`, which loads directly in Node.js, and
+`next build --webpack`, as Hostinger recommends for Next.js 16 on its build image.
+There should be no `next.config.ts` or generated `*.next.config.*` files left
+from the old upload. Clear the previous deployment's build cache, if offered.
+
+The committed lockfile pins Next.js and all native SWC packages to 16.3.4.
+Use the lockfile with a clean dependency install; do not upload local
+`node_modules`, `.next`, `.env.local`, or Hostinger account state.
+
+After deployment, open `/`, `/reviews`, and `/admin/login`. A signed-out visit
+to `/admin/dashboard` should redirect to the login page. Google reviews await
+the organisation's exact listing and a privately configured Places API key.
+
+References:
+- https://www.hostinger.com/support/how-to-fix-next-js-16-turbopack-build-errors-on-hostinger/
+- https://nextjs.org/docs/app/api-reference/config/next-config-js

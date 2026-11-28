@@ -24,5 +24,6 @@ const cli = new URL(nextBuild
   ? "../node_modules/vite/bin/vite.js"
   : "../node_modules/vinext/dist/cli.js", import.meta.url);
 process.argv = [process.execPath, fileURLToPath(cli), command,
+  ...(nextBuild && process.env.VERCEL !== "1" ? ["--webpack"] : []),
   ...(!managedLinux && command === "dev" ? ["--port", "5173"] : []), ...args];
 await import(cli.href);

@@ -19,7 +19,7 @@
     "start": "node scripts/start-server.mjs",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "db:generate": "drizzle-kit generate",
-    "hostinger:build": "next build",
+    "hostinger:build": "next build --webpack",
     "hostinger:start": "next start --hostname 0.0.0.0"
   },
   "dependencies": {
