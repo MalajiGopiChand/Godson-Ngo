@@ -21,7 +21,7 @@ Keep these application environment variables in hPanel before rebuilding:
 
 ```text
 DEPLOY_TARGET=node
-NEXT_PUBLIC_SITE_URL=https://godsonsociety.org
+NEXT_PUBLIC_SITE_URL=https://godsonsocialservicesociety.org
 NEXT_PUBLIC_SUPABASE_URL=https://feoemiyoydutfepkynbr.supabase.co
 NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_IaLEnwcx2cQkHKP20n1rYg_QhFY6OyE
 ```
