@@ -31,6 +31,17 @@ The application uses `next.config.mjs`, which loads directly in Node.js, and
 There should be no `next.config.ts` or generated `*.next.config.*` files left
 from the old upload. Clear the previous deployment's build cache, if offered.
 
+Supabase's `@supabase/supabase-js` dependency is already included as `^2.0.0`
+and its installed version is fixed by `package-lock.json`. The root `db.js`
+helper reads the existing `published_content` view and is used by the public
+website. It uses ES-module `import` syntax because this package has
+`"type": "module"`. The administrator login uses the existing Supabase SSR
+helpers for cookies and session refresh.
+
+If Hostinger adds Supabase environment variables automatically, confirm the
+two `NEXT_PUBLIC_SUPABASE_*` variable names above are present before the build.
+The website does not need a secret/service-role key in its deployment.
+
 The committed lockfile pins Next.js and all native SWC packages to 16.3.4.
 Use the lockfile with a clean dependency install; do not upload local
 `node_modules`, `.next`, `.env.local`, or Hostinger account state.
