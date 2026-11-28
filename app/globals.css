@@ -14,3 +14,41 @@
 @media(max-width:1000px){.header-inner{height:85px}.site-header nav{top:85px}.mobile-social{display:block;margin-top:8px}.mobile-social .social-links{margin-top:5px}.footer-brand-row>span{display:none}.footer-grid{grid-template-columns:1fr 1fr;gap:30px 60px}.impact-stat h3{font-size:.85rem}.impact-stat p{display:block;font-size:.7rem}.impact-bar{gap:15px;padding:25px}.impact-stat{padding-left:15px}.impact-stat>strong{font-size:2.5rem}.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.press-archive-intro{gap:25px}.press-archive-intro>div{flex-shrink:1}.press-search{grid-template-columns:1fr 190px 155px}.news-card .service-content{padding:22px}.press-cover{height:280px}.join-band .container{gap:30px}.join-band h2{font-size:1.65rem}}
 @media(max-width:700px){.site-header{border-top-width:3px}.header-inner{height:76px}.site-header nav{top:76px}.site-header .brand img{height:55px;width:55px}.site-header .brand strong{font-size:1.45rem}.site-header .brand small{font-size:.48rem}.hero{padding-top:32px}.impact-bar{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 0;padding:25px 20px}.impact-stat{padding-left:20px;min-height:100px}.impact-stat:nth-child(4){border-left:0;padding-left:0}.impact-stat>strong{font-size:2.65rem}.impact-stat h3{font-size:.87rem;max-width:140px}.impact-stat p{font-size:.7rem;display:block;max-width:140px}.metric-target{font-size:.58rem}.footer-brand-row{padding-block:28px;flex-direction:column;align-items:flex-start;gap:22px}.site-footer .brand img{height:68px;width:68px}.site-footer .brand strong{font-size:1.65rem}.site-footer .brand small{font-size:.55rem}.footer-brand-row .social-links{margin-left:0;gap:12px}.social-links a{width:40px;height:40px}.footer-grid{padding-top:30px;gap:25px 20px}.footer-grid>div:first-child{max-width:100%}.footer-grid h3{font-size:.9rem}.footer-grid .contact-line{font-size:.83rem}.footer-bottom{margin-top:30px;font-size:.71rem;gap:12px}.join-band{padding-block:40px}.join-band h2{font-size:2rem}.join-band p{font-size:.87rem}.join-band .container{gap:25px}.join-band .button{font-size:.83rem}.press-archive-intro{flex-direction:column;align-items:flex-start;padding:23px;gap:16px}.press-archive-intro strong{font-size:.95rem}.press-archive-intro small{font-size:.73rem}.press-archive-intro p{font-size:.8rem}.press-tools .filters{gap:7px}.press-tools .filters button{font-size:.73rem;padding:8px 12px}.press-search{grid-template-columns:1fr 1fr;gap:10px}.press-search input{grid-column:1/-1;font-size:.85rem}.press-search select{font-size:.76rem}.news-grid{grid-template-columns:1fr;gap:25px}.press-cover{height:310px;padding:18px}.news-card .service-content{padding:25px}.news-card h3{font-size:1.4rem;line-height:1.3}.news-card p{font-size:.93rem;-webkit-line-clamp:4}.news-card .text-link{font-size:.85rem}.press-meta{font-size:.73rem}.press-meta time{font-size:.71rem}.news-card .eyebrow{font-size:.65rem}.press-pagination{gap:5px;flex-wrap:wrap}.press-pagination button{font-size:.73rem;min-width:34px;padding-inline:8px}.article-facts{gap:12px 20px;font-size:.77rem}.telugu-headline{font-size:1.4rem;line-height:1.65}.original-clipping{padding:15px}.clipping-heading{align-items:flex-start;flex-direction:column;gap:8px}.clipping-heading h3{font-size:.95rem}.clipping-heading>span{font-size:.7rem}.original-clipping .gallery-tile{padding:5px}.original-clipping .gallery-tile>img{max-height:none}.source-note{font-size:.76rem}.press-results-note{scroll-margin-top:105px}}
 .lightbox-original{font-size:.75rem;margin:8px 5px 2px;color:var(--blue)}
+
+/* Community reviews: Google content remains distinct from organisation copy. */
+.google-reviews-section{scroll-margin-top:110px}
+.reviews-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:32px}
+.reviews-heading>div:first-child{max-width:620px}
+.reviews-heading h2{font-size:clamp(2rem,3.6vw,3.2rem);line-height:1.12;margin:15px 0}
+.reviews-heading p{color:#657b8b;line-height:1.7}
+.reviews-actions{display:flex;flex-direction:column;align-items:flex-start;gap:16px;flex-shrink:0}
+.google-review-summary{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:18px 22px;background:#f5f8f8;border:1px solid var(--line);border-radius:12px;margin-bottom:24px;color:#486172}
+.google-review-summary>img{height:18px;width:auto;max-width:120px;object-fit:contain;margin:10px 10px 5px 0}
+.google-review-summary>strong{font-size:1.8rem;color:var(--navy)}
+.google-review-summary>span:not(.review-stars){font-size:.8rem}
+.google-review-summary>small{font-size:.7rem;margin-left:auto;color:#637887}
+.review-stars{display:inline-flex;gap:3px;color:#ba7b0c}
+.reviews-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.review-card{padding:25px 22px;border:1px solid #e1e9e7;border-radius:15px;background:#fff;display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 6px 24px #12362905;transition:transform .25s,box-shadow .25s}
+.review-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px #1236290c}
+.review-author{display:flex;gap:11px;align-items:center;width:100%;margin-bottom:20px}
+.review-avatar{width:37px;height:37px;flex-shrink:0;border-radius:50%;display:grid;place-items:center;background:#e9f2ed;color:#246347;font-weight:600}
+.review-author a,.review-author strong{display:flex;align-items:center;gap:5px;font-size:.8rem;font-weight:600;overflow-wrap:anywhere}
+.review-author small{display:block;font-size:.69rem;color:#748893;margin-top:3px}
+.review-card>p{font-size:.85rem;line-height:1.85;color:#496172;margin:17px 0}
+.review-excerpt{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.review-expand{padding:0;border:0;background:none;color:var(--navy);font-size:.74rem;font-weight:600;cursor:pointer;margin-bottom:20px}
+.review-source{display:flex;gap:5px;align-items:center;margin-top:auto;padding-top:16px;font-size:.67rem;color:#5d7784}
+.rating-only{font-style:italic}
+.review-invitation{display:grid;grid-template-columns:.85fr 1.15fr;overflow:hidden;border-radius:22px;border:1px solid #dfe9e1;background:#f1f6ef;min-height:320px}
+.review-invitation-photo{min-height:320px;overflow:hidden}
+.review-invitation-photo img{width:100%;height:100%;object-fit:cover}
+.review-invitation>div:last-child{padding:42px 50px;align-self:center}
+.review-quote-icon{display:grid;place-items:center;width:56px;height:56px;border-radius:17px;background:white;color:#38724e;margin-bottom:22px}
+.review-invitation h3{font-size:clamp(1.5rem,2.4vw,2.15rem);line-height:1.18;margin-bottom:16px;max-width:430px}
+.review-invitation p{font-size:.94rem;line-height:1.85;color:#5b7568;max-width:430px;margin-bottom:25px}
+.review-note{font-size:.73rem;line-height:1.8;color:#657b8b;display:block;margin-top:20px;max-width:820px}
+.article-content a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1100px){.reviews-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.reviews-heading{align-items:flex-start}.review-invitation>div:last-child{padding:32px}}
+@media(max-width:700px){.reviews-heading{flex-direction:column;gap:20px}.reviews-actions{gap:14px}.review-invitation{grid-template-columns:1fr;border-radius:16px}.review-invitation-photo{height:210px;min-height:0}.review-invitation>div:last-child{padding:28px}.review-invitation h3{font-size:1.8rem}.review-invitation p{font-size:.88rem}.reviews-grid{grid-template-columns:1fr}.review-card{padding:25px}.google-review-summary{gap:10px;padding:13px 16px}.google-review-summary>small{margin-left:0;width:100%}.reviews-heading h2{max-width:370px}.reviews-heading p{font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){.review-card{transition:none}.review-card:hover{transform:none}}

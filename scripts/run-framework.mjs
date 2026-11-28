@@ -7,9 +7,9 @@ if (!["dev", "build"].includes(command)) throw new Error("Expected dev or build.
 const managedLinux = readExecutionProfile() === "managed-linux";
 // Vercel's Next.js adapter requires .next, even if the dashboard invokes
 // the default build script instead of the command in vercel.json.
-const vercelBuild = process.env.VERCEL === "1" && command === "build";
+const nextBuild = (process.env.VERCEL === "1" || process.env.DEPLOY_TARGET === "node") && command === "build";
 
-if (managedLinux && command === "build" && !vercelBuild) {
+if (managedLinux && command === "build" && !nextBuild) {
   const result = spawnSync("bash", [
     fileURLToPath(new URL("./build-verified.sh", import.meta.url)), ...args,
   ], { stdio: "inherit" });
@@ -18,7 +18,7 @@ if (managedLinux && command === "build" && !vercelBuild) {
 }
 
 // Import in this process so the preview owner retains its PID and signals.
-const cli = new URL(vercelBuild
+const cli = new URL(nextBuild
   ? "../node_modules/next/dist/bin/next"
   : managedLinux
   ? "../node_modules/vite/bin/vite.js"

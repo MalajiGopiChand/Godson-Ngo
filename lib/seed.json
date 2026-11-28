@@ -1022,14 +1022,14 @@
   },
   {
     "module": "statistics",
-    "slug": "planting-target",
+    "slug": "plants-planted",
     "position": 3,
     "data": {
-      "title": "Planting target",
+      "title": "Plants planted",
       "number": 12000,
       "suffix": "+",
-      "description": "A future goal for a greener community",
-      "is_target": true
+      "description": "Growing a greener community together",
+      "is_target": false
     }
   },
   {
@@ -1061,7 +1061,7 @@
       "title": "A Greener Community",
       "category": "ENVIRONMENT & AWARENESS",
       "description": "Planting, environmental learning and community participation for future generations.",
-      "body": "From sapling planting with children to awareness sessions on cultivation, our environmental activities encourage people to care for the world around them. Our 12,000+ planting figure is a future target, rather than a verified total already planted.",
+      "body": "Godson Social Service Society has planted more than 12,000 plants through our environmental activities. From sapling planting with children to awareness sessions on cultivation, we bring volunteers and local communities together to care for a greener tomorrow.",
       "image": "/media/archive/plant-awareness-session.jpg",
       "facilities": [
         "Planting and awareness activities",

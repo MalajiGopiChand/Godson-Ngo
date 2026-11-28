@@ -51,4 +51,4 @@ See [SETUP.md](SETUP.md) for Supabase setup, content management, authentication 
 
 Private environment files, administrator passwords, secret API keys, installed dependencies and generated build output are excluded from Git. Supabase credentials and content are configured separately from the source repository.
 
-The 12K+ planting counter is labelled as a **future target**, not a verified achieved total. Dates and publisher details in the press archive are based on the supplied clippings.
+The 12K+ planting counter records plants planted, based on the organisation’s supplied total. Dates and publisher details in the press archive are based on the supplied clippings.
