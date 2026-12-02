@@ -1,0 +1,22 @@
+GODSON WEBSITE - HOSTINGER UPLOAD
+
+1. Upload this ZIP as the source of the existing Node.js application.
+2. Select the ZIP root containing package.json as the application root.
+3. Framework: Next.js. Node version: 22.x. Package manager: npm.
+4. Install: npm ci --include=dev --include=optional
+5. Build: npm run build. Output directory: .next
+6. Start: npm start
+7. Keep the existing Supabase and NEXT_PUBLIC_SITE_URL environment variables.
+8. Add GOOGLE_PLACES_API_KEY privately in Hostinger for live review cards.
+   Enable Places API (New) in the Google Cloud project and configure billing.
+   The exact Google Place ID is already included in the website code.
+9. Check /contact for the map, and /reviews for the review section.
+
+This source ZIP excludes secrets, local dependencies and generated builds.
+Do not upload it as a static HTML website; build it as a Node.js application.
+Review cards show only 4 and 5 stars from Google's selection of up to 5 reviews.
+All reviews are available through the Google link.
+
+The supplied logs show successful startup. "no request in 300 seconds, exit"
+is an idle worker message, not a deployment build failure.
+See HOSTINGER.md for complete setup and troubleshooting notes.

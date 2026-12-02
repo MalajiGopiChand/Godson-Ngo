@@ -52,3 +52,117 @@
 @media(max-width:1100px){.reviews-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.reviews-heading{align-items:flex-start}.review-invitation>div:last-child{padding:32px}}
 @media(max-width:700px){.reviews-heading{flex-direction:column;gap:20px}.reviews-actions{gap:14px}.review-invitation{grid-template-columns:1fr;border-radius:16px}.review-invitation-photo{height:210px;min-height:0}.review-invitation>div:last-child{padding:28px}.review-invitation h3{font-size:1.8rem}.review-invitation p{font-size:.88rem}.reviews-grid{grid-template-columns:1fr}.review-card{padding:25px}.google-review-summary{gap:10px;padding:13px 16px}.google-review-summary>small{margin-left:0;width:100%}.reviews-heading h2{max-width:370px}.reviews-heading p{font-size:.9rem}}
 @media(prefers-reduced-motion:reduce){.review-card{transition:none}.review-card:hover{transform:none}}
+
+/* Swipeable community reviews and the contact location. */
+.review-selection-label{display:inline-flex;align-items:center;gap:8px;margin-top:17px;padding:8px 12px;border-radius:30px;background:#edf5e8;color:#32651e;font-size:.875rem;font-weight:600}
+.reviews-viewport{overflow:hidden;touch-action:pan-y pinch-zoom;padding:8px 0 18px}
+.reviews-track{display:flex;margin-left:-22px;align-items:stretch}
+.review-slide{flex:0 0 33.333%;min-width:0;padding-left:22px;display:flex}
+.review-slide .review-card{width:100%;padding:28px;border-radius:20px;background:linear-gradient(155deg,#fff,#f8fbf7);box-shadow:0 8px 18px #12362908}
+.review-card-top{display:flex;align-items:center;justify-content:space-between;width:100%;margin-bottom:28px;color:#94b89e}
+.review-card-top img{width:101px;height:18px;object-fit:contain}
+.review-slide .review-author a,.review-slide .review-author strong{font-size:1rem}
+.review-slide .review-author small{font-size:.875rem}
+.review-slide .review-card>p{font-size:1rem;line-height:1.8;margin:20px 0}
+.review-slide .review-source,.review-slide .review-expand{font-size:.875rem}
+.review-carousel-controls{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:14px}
+.review-carousel-buttons{display:flex;gap:10px}
+.review-carousel-buttons button{width:44px;height:44px;border:1px solid #d5e3db;border-radius:50%;background:white;color:var(--navy);display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s}
+.review-carousel-buttons button:hover{background:var(--navy);color:white}
+.review-carousel-dots{display:flex;gap:3px;justify-content:center;flex-wrap:wrap}
+.review-carousel-dots button{border:0;background:transparent;cursor:pointer;width:32px;height:44px;display:grid;place-items:center}
+.review-carousel-dots span{display:block;width:8px;height:8px;border-radius:10px;background:#c9d9d0;transition:width .3s,background .3s}
+.review-carousel-dots [aria-current=true] span{width:25px;background:#479f00}
+.review-autoplay{display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;border:1px solid #d5e3db;background:white;color:var(--navy);padding:0 14px;border-radius:30px;cursor:pointer;font-size:.875rem}
+.review-autoplay:disabled{opacity:.5;cursor:default}
+.reviews-carousel button:focus-visible,.reviews-carousel a:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+.review-loading{min-height:260px;display:flex;align-items:center;justify-content:center;gap:12px;border:1px solid var(--line);border-radius:20px;background:#f7faf5;color:#496172}
+.review-loading-dot{width:10px;height:10px;border-radius:50%;background:var(--green);animation:review-pulse 1.4s ease-in-out infinite}
+.review-invitation-write{margin-top:16px}
+.review-note{font-size:.875rem}
+@keyframes review-pulse{50%{opacity:.3;transform:scale(.8)}}
+.contact-map-section{display:grid;grid-template-columns:.85fr 1.15fr;border:1px solid #dce7df;border-radius:24px;overflow:hidden;margin-bottom:85px;background:#f3f8ef}
+.contact-map-info{padding:42px;display:flex;flex-direction:column;align-items:flex-start}
+.contact-map-info h2{font-size:clamp(2rem,3vw,2.8rem);line-height:1.14;margin:18px 0}
+.contact-map-info>p{font-size:1rem;line-height:1.8}
+.map-address{display:flex;align-items:flex-start;gap:12px;margin-top:25px;color:var(--green)}
+.map-address svg{flex-shrink:0;margin-top:3px}
+.map-address strong{display:block;font-size:1rem;color:var(--navy);margin-bottom:8px}
+.map-address address{font-style:normal;color:#496172;font-size:1rem;line-height:1.8}
+.contact-map-info .map-visiting-hours{font-size:.875rem;color:#5c7268;margin:18px 0 25px}
+.contact-map-info .text-link{margin-top:20px}
+.map-call{display:flex;align-items:center;gap:9px;margin-top:20px;font-size:.875rem;color:#496172}
+.contact-map-frame{display:flex;flex-direction:column;min-height:500px;background:#e9efe8}
+.contact-map-frame iframe{border:0;width:100%;min-height:440px;flex:1;display:block}
+.map-open-link{display:flex;align-items:center;justify-content:center;gap:8px;padding:17px;background:white;color:var(--navy);font-size:.875rem}
+@media(max-width:1000px){.review-slide{flex-basis:50%}.contact-map-info{padding:30px}.contact-map-section{grid-template-columns:1fr 1.1fr}}
+@media(max-width:700px){.review-slide{flex-basis:100%}.reviews-track{margin-left:-16px}.review-slide{padding-left:16px}.review-slide .review-card{padding:26px}.review-carousel-controls{gap:8px}.review-autoplay{padding-inline:10px}.review-carousel-buttons{gap:6px}.review-carousel-dots{gap:0}.review-carousel-dots button{width:25px}.contact-map-section{grid-template-columns:1fr;border-radius:18px;margin-bottom:50px}.contact-map-info{padding:28px}.contact-map-frame{min-height:380px}.contact-map-frame iframe{min-height:330px}.reviews-heading{align-items:stretch}.reviews-actions{flex-shrink:1}.reviews-heading .button{white-space:normal}}
+@media(prefers-reduced-motion:reduce){.review-loading-dot{animation:none}.review-carousel-dots span,.review-carousel-buttons button{transition:none}.review-slide .review-card:hover{transform:none}}
+
+/* World AIDS Day: red ribbon accents, community photographs and readable archives. */
+.aids-kicker{display:block;color:#a72343;font-size:.875rem;font-weight:700;letter-spacing:.08em;line-height:1.7}
+.aids-button{background:#ad2547;border-color:#ad2547;color:white;white-space:normal;text-align:center}
+.aids-button:hover{background:#871735;border-color:#871735}
+.aids-feature{display:grid;grid-template-columns:1.05fr 1fr;border:1px solid #efd6df;border-radius:22px;overflow:hidden;background:#fff4f6;margin-top:60px;margin-bottom:20px}
+.aids-feature-copy{padding:44px;align-self:center}
+.aids-feature h2{font-size:clamp(1.9rem,3vw,2.6rem);line-height:1.2;margin:16px 0}
+.aids-feature h2 em,.aids-hero h1 em{color:#a72343;font-style:normal}
+.aids-feature p{font-size:1rem;line-height:1.8;margin-bottom:26px;color:#5f5260}
+.aids-feature figure{margin:0;min-width:0;position:relative;min-height:360px}
+.aids-feature figure>img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.aids-feature figcaption{position:absolute;bottom:16px;left:16px;right:16px;padding:10px 14px;background:#fff;color:#5b3040;border-radius:7px;font-size:.875rem;line-height:1.5;width:fit-content;max-width:calc(100% - 32px)}
+.aids-hero{background:linear-gradient(120deg,#fff4f6,#fff 70%);padding:66px 0 72px;border-bottom:1px solid #f0dfe4}
+.aids-hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.aids-date{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:25px 0;color:#8c2440;font-size:1rem;font-weight:600}
+.aids-date>span{padding:6px 12px;border:1px solid #ecc5d1;border-radius:30px;font-size:.875rem;background:white}
+.aids-hero h1{font-size:clamp(2.5rem,4.3vw,4.3rem);line-height:1.12;letter-spacing:-.045em;margin:20px 0 25px}
+.aids-hero-copy>p{font-size:1.125rem;line-height:1.85;max-width:530px;color:#635663}
+.aids-hero .button-row{align-items:center;margin-top:30px;gap:20px}
+.aids-text-link{font-size:.875rem;color:#8b2642;text-decoration:underline;text-underline-offset:5px;font-weight:600}
+.aids-location{display:flex;gap:10px;align-items:flex-start;color:#695d68;font-size:.875rem;line-height:1.7;margin-top:28px}
+.aids-location svg{flex-shrink:0;margin-top:3px}
+.aids-hero-photo{margin:0;min-width:0;border-radius:25px;overflow:hidden;background:#f2e4e9;box-shadow:0 20px 50px #6c193316}
+.aids-hero-photo>img{width:100%;height:auto;aspect-ratio:1.2;object-fit:cover;object-position:center;display:block}
+.aids-hero-photo figcaption{display:flex;gap:12px;align-items:center;padding:20px 24px;background:white;color:#98203f;font-weight:600;font-size:1rem;line-height:1.5}
+.aids-hero-photo figcaption svg{flex-shrink:0}
+.aids-hero-photo figcaption small{display:block;font-size:.875rem;color:#73626a;font-weight:400;margin-top:3px}
+.aids-programme{display:grid;grid-template-columns:1.25fr 1fr;gap:75px;align-items:start;scroll-margin-top:110px}
+.aids-programme h2,.aids-section-heading h2,.aids-invitation h2{font-size:clamp(2rem,3.3vw,3rem);line-height:1.16;margin:16px 0 24px}
+.aids-programme p{font-size:1rem;line-height:1.9;color:#586575}
+.aids-programme-note{padding:34px;border:1px solid #edd9e0;background:#fff7f9;border-radius:18px;color:#a72343}
+.aids-programme-note h3{font-size:1.5rem;margin:18px 0}
+.aids-programme-note p{margin-bottom:16px}
+.aids-programme-note .text-link{font-size:1rem;line-height:1.6;color:#98203f;display:inline-flex;align-items:center;gap:9px}
+.aids-awareness{background:#f7f9fb;padding:70px 0}
+.aids-section-heading{max-width:760px;margin-bottom:35px}
+.aids-section-heading>p{font-size:1rem;line-height:1.85;color:#5c6a79}
+.aids-awareness-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.aids-awareness-grid article{padding:32px;border:1px solid #e1e7eb;border-radius:16px;background:white}
+.aids-awareness-grid svg{color:#a72343;margin-bottom:22px}
+.aids-awareness-grid h3{font-size:1.3rem;margin-bottom:15px;line-height:1.3}
+.aids-awareness-grid p{font-size:1rem;line-height:1.85;color:#5c6a79;margin:0}
+.aids-health-source{font-size:.875rem;line-height:1.8;color:#5c6a79;margin:25px 0 0;max-width:900px}
+.aids-health-source a{color:#8b2642;text-decoration:underline;text-underline-offset:3px}
+.aids-archive{scroll-margin-top:110px}
+.aids-archive-label{display:flex;gap:12px;align-items:flex-start;border-left:3px solid #ae284b;background:#fff4f7;padding:17px 21px;margin-bottom:30px;color:#6b4654;font-size:.875rem;line-height:1.7}
+.aids-archive-label svg{flex-shrink:0;margin-top:4px}
+.aids-archive-label strong{display:block;color:#8b2642;margin-bottom:3px}
+.aids-archive .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.aids-archive .gallery-tile{aspect-ratio:1.8;border-radius:14px}
+.aids-archive .gallery-tile>span{font-size:1rem;line-height:1.5;padding:35px 22px 18px;background:linear-gradient(transparent,#192c43e8)}
+.aids-archive .gallery-tile small{font-size:.875rem}
+.aids-photo-note{font-size:.875rem;line-height:1.8;color:#5c6a79;margin-top:23px}
+.aids-press-section{background:#f6f8fa}
+.aids-press .service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.aids-press .press-cover{height:360px}
+.aids-press .news-card h3{font-size:1.5rem}
+.aids-press .news-card p,.aids-press .news-card .text-link{font-size:1rem}
+.aids-press .press-meta,.aids-press .press-meta time,.aids-press .news-card .eyebrow,.aids-press .press-label{font-size:.875rem;letter-spacing:0}
+.aids-invitation{text-align:center;max-width:740px}
+.aids-invitation>svg{color:#a72343;margin:0 auto}
+.aids-invitation>p{font-size:1rem;line-height:1.85;color:#5c6a79}
+.aids-invitation .button-row{justify-content:center;margin-top:28px}
+.aids-invitation .aids-contact{font-size:.875rem;margin-top:30px}
+.aids-feature a:focus-visible,.aids-hero a:focus-visible,.aids-programme a:focus-visible,.aids-invitation a:focus-visible{outline:3px solid #ad2547;outline-offset:5px}
+@media(max-width:1000px){.aids-hero-grid{gap:30px}.aids-feature-copy{padding:30px}.aids-programme{gap:35px}.aids-awareness-grid article{padding:25px}.aids-hero h1{font-size:3rem}}
+@media(max-width:700px){.aids-feature{grid-template-columns:1fr;border-radius:16px;margin-top:35px}.aids-feature-copy{padding:28px}.aids-feature figure{min-height:240px}.aids-hero{padding:35px 0 40px}.aids-hero-grid{grid-template-columns:1fr;gap:30px}.aids-hero h1{font-size:clamp(2.5rem,10vw,3.3rem)}.aids-hero-copy>p{font-size:1rem}.aids-hero-photo>img{aspect-ratio:1.6}.aids-hero-photo figcaption{padding:18px}.aids-programme{grid-template-columns:1fr;gap:25px}.aids-programme-note{padding:26px}.aids-awareness{padding:45px 0}.aids-awareness-grid{grid-template-columns:1fr;gap:16px}.aids-archive .gallery-grid{grid-template-columns:1fr;gap:18px}.aids-archive .gallery-tile{aspect-ratio:1.6}.aids-press .service-grid{grid-template-columns:1fr}.aids-press .press-cover{height:320px}.aids-invitation h2{font-size:2.1rem}.aids-hero .button-row{align-items:flex-start;flex-direction:column}.aids-date{font-size:.95rem;gap:8px}.aids-kicker{letter-spacing:.04em}.aids-location{max-width:340px}}

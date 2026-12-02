@@ -1,5 +1,6 @@
 import { getSiteData } from '@/lib/content';
 import { googleLink, normalizeGoogleReviews, reviewLinks } from '@/lib/google-reviews.mjs';
+import { googleListing } from '@/lib/google-listing.mjs';
 
 export const dynamic = 'force-dynamic';
 const headers = { 'Cache-Control': 'no-store, max-age=0', 'X-Content-Type-Options': 'nosniff' };
@@ -7,7 +8,7 @@ const headers = { 'Cache-Control': 'no-store, max-age=0', 'X-Content-Type-Option
 export async function GET() {
   const { items } = await getSiteData();
   const settings = items.find(item => item.module === 'settings' && item.slug === 'website')?.data || {};
-  const placeId = String(process.env.GOOGLE_PLACE_ID || settings.google_place_id || '').trim();
+  const placeId = String(process.env.GOOGLE_PLACE_ID || settings.google_place_id || googleListing.placeId).trim();
   const key = process.env.GOOGLE_PLACES_API_KEY;
   const links = reviewLinks(settings, placeId);
   if (!key || !/^[A-Za-z0-9_-]{10,200}$/.test(placeId)) {
